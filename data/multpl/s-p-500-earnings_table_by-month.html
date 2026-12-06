@@ -1,0 +1,15163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+
+@font-face{font-family:concourse_ot_3_book;font-style:normal;font-weight:400;font-stretch:normal;font-display:swap;src:url("/static/fonts/concourse_ot_3_book.woff2") format("woff2")}@font-face{font-family:concourse_ot_3_book;font-style:italic;font-weight:400;font-stretch:normal;font-display:swap;src:url("/static/fonts/concourse_ot_3_book_italic.woff2") format("woff2")}a,abbr,acronym,address,applet,article,aside,audio,b,big,blockquote,body,canvas,caption,center,cite,code,dd,del,details,dfn,div,dl,dt,em,embed,fieldset,figcaption,figure,footer,form,h1,h2,h3,h4,h5,h6,header,hgroup,html,i,iframe,img,ins,kbd,label,legend,li,mark,menu,nav,object,ol,output,p,pre,q,ruby,s,samp,section,small,span,strike,strong,sub,summary,sup,table,tbody,td,tfoot,th,thead,time,tr,tt,u,ul,var,video{margin:0;padding:0;border:0;font:inherit;font-size:100%;vertical-align:baseline}html{line-height:1}ol,ul{list-style:none}table{border-collapse:collapse;border-spacing:0}caption,td,th{text-align:left;font-weight:400;vertical-align:middle}blockquote,q{quotes:none}blockquote:after,blockquote:before,q:after,q:before{content:"";content:none}a img{border:none}article,aside,details,figcaption,figure,footer,header,hgroup,main,menu,nav,section,summary{display:block}:root{--layout_width:780px;--link_color:#307EB6;--hr_color:#e0e0ee}html{font-size:100%;line-height:1.5em}body{background-color:#fff;color:#111;font-family:concourse_ot_3_book,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}#box{min-width:890px;margin:0 auto;position:relative}#box,#container,#content{height:auto}h1{font-size:2em;line-height:1.5em;margin-top:24px;margin-botom:24px;color:#222}h1 a,h1 a:focus,h1 a:hover,h1 a:visited{color:#222;text-decoration:none}h1 a:hover{text-decoration:none;color:var(--link_color)}a{color:var(--link_color);text-decoration:none}a:focus,a:hover{text-decoration:underline}#head{width:var(--layout_width);margin:0 auto;margin-bottom:1.5em}#container{position:relative}#container #ads{width:var(--layout_width);margin:0 auto;margin-bottom:1.5em}.responsive_horizontal{height:90px}img{display:block}.current,b{font-weight:700}p{margin-bottom:1.5em}#footer{width:780px;margin:0 auto;margin-top:23px;border-top:1px solid var(--hr_color);padding-top:23px;font-size:.75em;margin-bottom:2em;color:#666;text-align:center;position:relative}#footer #footer-nav{text-align:center;list-style-type:none;padding:0;margin:0;display:flex;justify-content:center}#footer #footer-nav li{margin:0 8px;display:inline-block;vertical-align:middle}.clear{clear:both}table{font-variant-numeric:tabular-nums}ul{list-style:circle}form.donate{display:inline}input.donate{position:absolute;margin-top:-1px}div.donate-space{width:92px;float:right}ul.see-also{margin-top:1.5em}h3{font-weight:700}#globalheader{width:100%;background:#666;display:block}#gh-content{width:100%;max-width:980px;min-width:var(--layout_width);margin:0 auto}#globalnav{display:block;margin:0 8px;position:relative;font-size:.75em;line-height:1em}#gnavlist:after{content:'';width:100%;display:inline-block;font-size:0;line-height:0}#gnavlist:before{content:'';width:100%;display:inline-block}#gnavlist{width:auto;text-justify:distribute-all-lines;text-align:justify}#gnavlist .current{opacity:.5;font-weight:400}#gnavlist .current a:hover{opacity:1}#gnavlist li{display:inline-block;position:relative}#gnavlist li a{color:#fff;transition:opacity .2s cubic-bezier(.645, .045, .355, 1)}#gnavlist li a:hover{text-decoration:none;opacity:.66;transition:opacity .2s cubic-bezier(.645, .045, .355, 1)}#globalnav div.logo{display:inline}#globalnav div.logo a{font-size:16px;line-height:1.5em}#globalnav div.logo a:hover{text-decoration:none}#mobile{display:none}ul.nav li{display:inline-block;position:relative;padding:0 2px 0 8px}ul.nav li:first-child{padding-left:0}ul.nav li:first-child:after{content:none}ul.nav li:after{content:'';background:#e0e0ee;height:16px;left:1px;margin-top:-8px;position:absolute;top:50%;width:1px}#subnav{margin-top:1.5em;margin-bottom:1.5em}#subnav .share{float:right;background:url("/static/icon_facebook_blue_2x.png") 8px 2px no-repeat;background-size:20px auto;padding:0 0 0 34px;vertical-align:baseline}@media only screen and (max-device-width:779px){:root{--standard_margin:8px;--nav_padding:16px}html{width:100%}#box{min-width:initial;margin:0 var(--standard_margin);position:relative}h1{font-size:20px;font-weight:700;border:0}#head{width:100%}#container #ads{width:100%}#footer{width:100%;font-size:16px;margin-bottom:16px}#footer #footer-nav{display:initial;justify-content:initial}#footer #footer-nav li{display:block;vertical-align:middle;border-bottom:1px solid;border-color:var(--hr_color);padding:var(--nav_padding) 0}#footer #footer-nav .donate-space{display:none}#footer #footer-nav input.donate{position:initial;margin:initial}#globalheader{opacity:1!important}#gh-content{max-width:initial;min-width:initial;position:relative}#globalnav{margin:0 auto!important;width:100%!important;height:44px}#globalnav a{color:#fff}#gnavlist{display:none}#mobile{display:block}#mobile .menu{display:block;position:absolute;top:14px;right:var(--standard_margin);height:100%;font-size:16px}#mobile div.logo{display:block;position:relative;text-align:center;font-size:16px;top:5px;letter-spacing:2px}.see-also h3{padding-bottom:10px;text-transform:uppercase}.see-also li:last-child a{border-bottom:1px solid;border-color:var(--hr_color)}.see-also a{display:block;padding:10px 0;border-top:1px solid;border-color:var(--hr_color)}.see-also .sa-col{float:none;width:auto}.see-also .sa-col:first-child li:last-child a{border-bottom:0}}#table{width:var(--layout_width);margin:0 auto}#tablenav{margin-bottom:1.5em}#tablenav div:first-child{float:left;margin-right:8px}#_table #table-ads,#_table #table-responsive-ads{margin-top:1.5em;margin-bottom:1.5em}#_table #table-responsive-ads .adsbygoogle{display:inline-block;width:336px;height:280px}@media only screen and (max-device-width:335px){#_table #table-responsive-ads .adsbygoogle{display:inline-block;width:300px;height:250px}}#_table .tcol{float:left;width:50%}#_table .rcol{float:right;width:50%}#_table table#datatable{border-collapse:separate;border:1px solid #d7d7d7;margin-bottom:23px;box-shadow:0 1px 3px rgba(0,0,0,.45)}#_table table#datatable th{text-align:center;font-weight:700}#datatable abbr{text-decoration:none}#datatable th,#datatable tr.even{background-color:#f4f4f4}#datatable tr{line-height:3}#_table table#datatable th,#datatable td{border-right:1px solid #fff;border-left:1px solid #eaeaea;padding:0 12px}#datatable td{text-align:right}#datatable caption{text-align:right}#datatable2 th{padding-bottom:1.5em;text-align:right}#datatable2 td{text-align:right}#datatable2 td:last-child{padding-left:calc(2*1.5em)}@media only screen and (max-device-width:779px){#table{width:100%}#_table{width:100%}#_table #table-ads,#_table #table-responsive-ads{text-align:center}#_table .tcol{margin-right:0!important;float:none!important}#_table .rcol,#_table .tcol{width:100%}#datatable{width:99%}#datatable th .title{display:none}#datatable th{text-align:center!important}#datatable td{text-align:center!important}#datatable caption{padding-right:3em}}
+
+</style>
+<title>S&P 500 Earnings by Month - Multpl</title>
+<meta name="viewport" content="initial-scale=1" />
+<meta property="og:site_name" content="Multpl" />
+
+
+<meta name="description" content="S&P 500 Earnings table by month, historic, and current data. Current S&P 500 Earnings is 264.69." />
+<link rel="canonical"
+href="https://www.multpl.com/s-p-500-earnings/table/by-month">
+<link rel="alternate" type="application/rss+xml"
+title="S&P 500 Earnings by Month"
+href="/s-p-500-earnings/atom" />
+
+</head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G68NEHRYCR"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-G68NEHRYCR');
+</script>
+<div id="globalheader">
+<div id="gh-content">
+<div id="globalnav">
+<ul id="gnavlist" role="navigation">
+
+<li><a href="/s-p-500-pe-ratio">S&amp;P 500 PE Ratio</a></li>
+<li><a href="/shiller-pe">Shiller PE Ratio</a></li>
+<li>
+<a href="/10-year-treasury-rate">10 Year Treasury Rate</a>
+</li>
+<li><a href="/s-p-500-dividend-yield">S&amp;P 500 Dividend Yield</a></li>
+<li class="current"><a href="/s-p-500-earnings">S&amp;P 500 Earnings</a></li>
+<li>
+<a href="/s-p-500-historical-prices">S&amp;P 500 Historical Prices</a>
+</li>
+<li><a href="/sitemap">more</a></li>
+<li>
+<div class="logo">
+<a href="/">multpl</a>
+</div>
+</li>
+</ul>
+<div id="mobile">
+<div class="logo" style="text-align:left !important;">
+<a href="/">
+<svg xmlns="http://www.w3.org/2000/svg" height=18 viewBox="0 0 309.74 71" style="margin-top:8px; margin-left: 10px"><defs><style>.cls-1,.cls-2,.cls-3{fill:#fff;} .cls-2,.cls-3{stroke:#666;stroke-miterlimit:10;}.cls-3{stroke-width:4px;}</style></defs><g id="Layer_2" data-name="Layer 2"><g id="Layer_1-2" data-name="Layer 1"><path class="cls-1" d="M77.54,47.2h5.32V25.66a1.39,1.39,0,0,0-1.58-1.51h-4.1V17.31h9.57c3.24,0,4.83,1.52,4.83,4.11v1.65a9.75,9.75,0,0,1-.15,1.59h.15c1.87-3.75,6.48-8.21,12.53-8.21,5.11,0,8.78,2.38,10.22,8h.15a14.29,14.29,0,0,1,12.74-8c7.42,0,11.81,4.32,11.81,14V47.2h5.33V54H129.88V32.15c0-4.18-.79-7.35-5-7.35-6.26,0-9.36,6.27-9.36,13V47.2h5.33V54h-14.4V32.15c0-4-.65-7.35-5-7.35C95,24.8,92,31.64,92,38.27V47.2h5.26V54H77.54Z"/><path class="cls-1" d="M152.78,24.15h-5.69V17.31h14.83v22c0,4.39,1.15,7.41,5.76,7.41,6.34,0,10.16-6.48,10.16-13.1V24.15h-5.62V17.31H187V45.68a1.44,1.44,0,0,0,1.58,1.59h3.53V54H183c-3.24,0-4.75-1.52-4.75-4.11V48.56c0-.93.07-1.73.07-1.73h-.15c-.43,1.23-4.17,8.07-13.39,8.07-7.34,0-12-4-12-14Z"/><path class="cls-1" d="M199.29,9.75H193.6V2.91h14.76V41.79c0,3.32.72,5,3.75,5,1,0,1.72-.07,1.72-.07v7.35a26.89,26.89,0,0,1-3.31.21c-5.83,0-11.23-1.94-11.23-12Z"/><path class="cls-1" d="M222.62,24.15H217V17.31h5.91V7.3h8.85v10h8.35v6.84h-8.35V39.63c0,6.27,4.75,7.13,7.35,7.13,1,0,1.65-.07,1.65-.07v7.49a16.51,16.51,0,0,1-2.81.22c-5.18,0-15.33-1.52-15.33-13.83Z"/><path class="cls-1" d="M250.77,61.6V25.74a1.45,1.45,0,0,0-1.59-1.59h-4.1V17.31h9.43c3.39,0,4.54,1.59,4.54,3.46V21c0,.86-.07,1.65-.07,1.65h.14s3.17-6.19,11.81-6.19c9.94,0,16.27,7.85,16.27,19.22,0,11.67-7.12,19.23-16.77,19.23a12.81,12.81,0,0,1-10.59-5.18h-.14a21.73,21.73,0,0,1,.21,3.16V61.6h5.33v6.84h-19.8V61.6Zm18-14.4c5,0,9.22-4.11,9.22-11.38,0-7-3.75-11.52-9.15-11.52-4.75,0-9.21,3.45-9.21,11.59C259.63,41.58,262.79,47.2,268.77,47.2Z"/><path class="cls-1" d="M295.19,9.75H289.5V2.91h14.77V41.79c0,3.32.72,5,3.74,5,1,0,1.73-.07,1.73-.07v7.35a26.89,26.89,0,0,1-3.31.21c-5.84,0-11.24-1.94-11.24-12Z"/><circle class="cls-2" cx="35.5" cy="35.5" r="35"/><path class="cls-3" d="M2.65,54.58l22-33.79L44.93,47.58S68.16,16,66.69,14.45"/><circle class="cls-3" cx="25" cy="21" r="5"/><circle class="cls-3" cx="45" cy="47" r="5"/><circle class="cls-3" cx="64" cy="19" r="5"/><circle class="cls-3" cx="7" cy="49" r="5"/></g></g></svg>
+</a>
+</div>
+
+<div class="menu">
+<a href="/sitemap">menu</a>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+<div id="box">
+<div id="head">
+
+<h1><a href="/s-p-500-earnings"
+>S&P 500 Earnings by Month</a></h1>
+
+
+</div>
+<div id="container">
+
+<div id="ads">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2952384934569318"
+crossorigin="anonymous"></script>
+<!-- responsive_horizontal -->
+<ins class="adsbygoogle responsive_horizontal"
+style="display:block; max-height: 90px"
+data-ad-client="ca-pub-2952384934569318"
+data-ad-slot="3376157749"
+
+</ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+<div id="content">
+
+<div id="table">
+
+<div id="subnav">
+<ul role="navigation" class="nav">
+<li><a href="/s-p-500-earnings"
+
+>Chart</a></li>
+<li><a href="/s-p-500-earnings/table/by-year"
+
+class="current"
+
+>Table</a></li>
+
+
+<a id="fb-link" href="https://www.facebook.com/dialog/share?app_id=890838620959848&display=popup&href=https://www.multpl.com/s-p-500-earnings/table/by-month&redirect_uri=https://www.multpl.com/s-p-500-earnings/table/by-month">
+<li class="share">
+Share
+</li>
+</a>
+</ul>
+</div>
+
+<div id="tablenav">
+<div><b>Show:</b></div>
+<ul class="nav">
+<li>
+<a href="/s-p-500-earnings/table/by-year"
+
+>By Year</a>
+</li>
+<li>
+<a href="/s-p-500-earnings/table/by-month"
+
+class="current"
+
+>By Month</a>
+</li>
+</ul>
+</div>
+
+<div>
+<div id="_table">
+
+<div class="tcol">
+
+<table id="datatable">
+
+<tr>
+<th>Date</th>
+<th>Value</th>
+</tr>
+
+
+<tr class="odd">
+<td>Mar 31, 2026</td>
+<td>
+&#x2002;
+264.69
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 2026</td>
+<td>
+&#x2002;
+260.28
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2026</td>
+<td>
+&#x2002;
+254.29
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2025</td>
+<td>
+&#x2002;
+247.98
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2025</td>
+<td>
+&#x2002;
+246.08
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2025</td>
+<td>
+&#x2002;
+243.98
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2025</td>
+<td>
+&#x2002;
+240.66
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2025</td>
+<td>
+&#x2002;
+237.31
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2025</td>
+<td>
+&#x2002;
+234.01
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2025</td>
+<td>
+&#x2002;
+230.39
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2025</td>
+<td>
+&#x2002;
+229.15
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2025</td>
+<td>
+&#x2002;
+227.60
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2025</td>
+<td>
+&#x2002;
+226.28
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 2025</td>
+<td>
+&#x2002;
+224.51
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2025</td>
+<td>
+&#x2002;
+223.23
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2024</td>
+<td>
+&#x2002;
+222.39
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2024</td>
+<td>
+&#x2002;
+218.97
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2024</td>
+<td>
+&#x2002;
+215.36
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2024</td>
+<td>
+&#x2002;
+212.12
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2024</td>
+<td>
+&#x2002;
+210.92
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2024</td>
+<td>
+&#x2002;
+209.56
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2024</td>
+<td>
+&#x2002;
+208.26
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2024</td>
+<td>
+&#x2002;
+206.72
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2024</td>
+<td>
+&#x2002;
+205.46
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2024</td>
+<td>
+&#x2002;
+204.64
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 2024</td>
+<td>
+&#x2002;
+206.33
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2024</td>
+<td>
+&#x2002;
+207.99
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2023</td>
+<td>
+&#x2002;
+209.50
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2023</td>
+<td>
+&#x2002;
+206.32
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2023</td>
+<td>
+&#x2002;
+202.95
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2023</td>
+<td>
+&#x2002;
+199.91
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2023</td>
+<td>
+&#x2002;
+199.23
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2023</td>
+<td>
+&#x2002;
+198.92
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2023</td>
+<td>
+&#x2002;
+198.12
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2023</td>
+<td>
+&#x2002;
+196.62
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2023</td>
+<td>
+&#x2002;
+194.98
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2023</td>
+<td>
+&#x2002;
+193.81
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 2023</td>
+<td>
+&#x2002;
+193.55
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2023</td>
+<td>
+&#x2002;
+193.73
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2022</td>
+<td>
+&#x2002;
+194.38
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2022</td>
+<td>
+&#x2002;
+199.14
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2022</td>
+<td>
+&#x2002;
+204.29
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2022</td>
+<td>
+&#x2002;
+210.49
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2022</td>
+<td>
+&#x2002;
+212.89
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2022</td>
+<td>
+&#x2002;
+214.76
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2022</td>
+<td>
+&#x2002;
+216.68
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2022</td>
+<td>
+&#x2002;
+221.81
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2022</td>
+<td>
+&#x2002;
+226.43
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2022</td>
+<td>
+&#x2002;
+229.88
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 2022</td>
+<td>
+&#x2002;
+232.94
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2022</td>
+<td>
+&#x2002;
+235.05
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2021</td>
+<td>
+&#x2002;
+237.01
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2021</td>
+<td>
+&#x2002;
+228.73
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2021</td>
+<td>
+&#x2002;
+220.80
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2021</td>
+<td>
+&#x2002;
+213.50
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2021</td>
+<td>
+&#x2002;
+207.32
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2021</td>
+<td>
+&#x2002;
+200.98
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2021</td>
+<td>
+&#x2002;
+195.14
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2021</td>
+<td>
+&#x2002;
+184.31
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2021</td>
+<td>
+&#x2002;
+173.05
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2021</td>
+<td>
+&#x2002;
+161.63
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 2021</td>
+<td>
+&#x2002;
+148.36
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2021</td>
+<td>
+&#x2002;
+134.67
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2020</td>
+<td>
+&#x2002;
+120.68
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2020</td>
+<td>
+&#x2002;
+122.55
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2020</td>
+<td>
+&#x2002;
+124.22
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2020</td>
+<td>
+&#x2002;
+126.02
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2020</td>
+<td>
+&#x2002;
+126.63
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2020</td>
+<td>
+&#x2002;
+127.46
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2020</td>
+<td>
+&#x2002;
+128.54
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2020</td>
+<td>
+&#x2002;
+136.67
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2020</td>
+<td>
+&#x2002;
+144.10
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2020</td>
+<td>
+&#x2002;
+150.51
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 2020</td>
+<td>
+&#x2002;
+160.14
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2020</td>
+<td>
+&#x2002;
+170.56
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2019</td>
+<td>
+&#x2002;
+181.25
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2019</td>
+<td>
+&#x2002;
+178.24
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2019</td>
+<td>
+&#x2002;
+175.30
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2019</td>
+<td>
+&#x2002;
+172.86
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2019</td>
+<td>
+&#x2002;
+174.02
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2019</td>
+<td>
+&#x2002;
+175.04
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2019</td>
+<td>
+&#x2002;
+176.36
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2019</td>
+<td>
+&#x2002;
+176.01
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2019</td>
+<td>
+&#x2002;
+176.01
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2019</td>
+<td>
+&#x2002;
+176.55
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 2019</td>
+<td>
+&#x2002;
+176.67
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2019</td>
+<td>
+&#x2002;
+176.53
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2018</td>
+<td>
+&#x2002;
+175.98
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2018</td>
+<td>
+&#x2002;
+174.53
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2018</td>
+<td>
+&#x2002;
+173.07
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2018</td>
+<td>
+&#x2002;
+172.49
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2018</td>
+<td>
+&#x2002;
+169.20
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2018</td>
+<td>
+&#x2002;
+165.80
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2018</td>
+<td>
+&#x2002;
+162.32
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2018</td>
+<td>
+&#x2002;
+159.46
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2018</td>
+<td>
+&#x2002;
+157.00
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2018</td>
+<td>
+&#x2002;
+154.48
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 2018</td>
+<td>
+&#x2002;
+152.34
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2018</td>
+<td>
+&#x2002;
+150.54
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2017</td>
+<td>
+&#x2002;
+148.85
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2017</td>
+<td>
+&#x2002;
+147.50
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2017</td>
+<td>
+&#x2002;
+146.24
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2017</td>
+<td>
+&#x2002;
+144.88
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2017</td>
+<td>
+&#x2002;
+144.26
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2017</td>
+<td>
+&#x2002;
+143.30
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2017</td>
+<td>
+&#x2002;
+141.81
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2017</td>
+<td>
+&#x2002;
+140.24
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2017</td>
+<td>
+&#x2002;
+138.67
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2017</td>
+<td>
+&#x2002;
+137.37
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 2017</td>
+<td>
+&#x2002;
+134.86
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2017</td>
+<td>
+&#x2002;
+132.66
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2016</td>
+<td>
+&#x2002;
+130.78
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2016</td>
+<td>
+&#x2002;
+128.31
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2016</td>
+<td>
+&#x2002;
+125.59
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2016</td>
+<td>
+&#x2002;
+123.23
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2016</td>
+<td>
+&#x2002;
+122.53
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2016</td>
+<td>
+&#x2002;
+121.63
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2016</td>
+<td>
+&#x2002;
+120.44
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2016</td>
+<td>
+&#x2002;
+120.61
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2016</td>
+<td>
+&#x2002;
+120.87
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2016</td>
+<td>
+&#x2002;
+121.22
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 2016</td>
+<td>
+&#x2002;
+121.79
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2016</td>
+<td>
+&#x2002;
+121.93
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2015</td>
+<td>
+&#x2002;
+122.17
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2015</td>
+<td>
+&#x2002;
+123.69
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2015</td>
+<td>
+&#x2002;
+125.36
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2015</td>
+<td>
+&#x2002;
+127.24
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2015</td>
+<td>
+&#x2002;
+129.03
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2015</td>
+<td>
+&#x2002;
+130.83
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2015</td>
+<td>
+&#x2002;
+132.82
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2015</td>
+<td>
+&#x2002;
+135.31
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2015</td>
+<td>
+&#x2002;
+138.05
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2015</td>
+<td>
+&#x2002;
+140.37
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 2015</td>
+<td>
+&#x2002;
+142.66
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2015</td>
+<td>
+&#x2002;
+144.74
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2014</td>
+<td>
+&#x2002;
+145.51
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2014</td>
+<td>
+&#x2002;
+146.40
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2014</td>
+<td>
+&#x2002;
+147.32
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2014</td>
+<td>
+&#x2002;
+148.66
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2014</td>
+<td>
+&#x2002;
+147.44
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2014</td>
+<td>
+&#x2002;
+145.87
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2014</td>
+<td>
+&#x2002;
+144.49
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2014</td>
+<td>
+&#x2002;
+143.69
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2014</td>
+<td>
+&#x2002;
+143.13
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2014</td>
+<td>
+&#x2002;
+142.53
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 2014</td>
+<td>
+&#x2002;
+143.14
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2014</td>
+<td>
+&#x2002;
+143.36
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2013</td>
+<td>
+&#x2002;
+143.58
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2013</td>
+<td>
+&#x2002;
+140.79
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2013</td>
+<td>
+&#x2002;
+137.72
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2013</td>
+<td>
+&#x2002;
+134.59
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2013</td>
+<td>
+&#x2002;
+133.12
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2013</td>
+<td>
+&#x2002;
+131.65
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2013</td>
+<td>
+&#x2002;
+130.07
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2013</td>
+<td>
+&#x2002;
+128.83
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2013</td>
+<td>
+&#x2002;
+127.51
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2013</td>
+<td>
+&#x2002;
+125.82
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 2013</td>
+<td>
+&#x2002;
+125.58
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2013</td>
+<td>
+&#x2002;
+126.03
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2012</td>
+<td>
+&#x2002;
+125.83
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2012</td>
+<td>
+&#x2002;
+125.48
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2012</td>
+<td>
+&#x2002;
+124.88
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2012</td>
+<td>
+&#x2002;
+124.83
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2012</td>
+<td>
+&#x2002;
+126.07
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2012</td>
+<td>
+&#x2002;
+127.47
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2012</td>
+<td>
+&#x2002;
+127.95
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2012</td>
+<td>
+&#x2002;
+128.06
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2012</td>
+<td>
+&#x2002;
+128.21
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2012</td>
+<td>
+&#x2002;
+128.90
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 2012</td>
+<td>
+&#x2002;
+129.10
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2012</td>
+<td>
+&#x2002;
+128.89
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2011</td>
+<td>
+&#x2002;
+128.67
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2011</td>
+<td>
+&#x2002;
+128.37
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2011</td>
+<td>
+&#x2002;
+128.27
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2011</td>
+<td>
+&#x2002;
+128.02
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2011</td>
+<td>
+&#x2002;
+126.69
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2011</td>
+<td>
+&#x2002;
+125.51
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2011</td>
+<td>
+&#x2002;
+124.08
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2011</td>
+<td>
+&#x2002;
+122.69
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2011</td>
+<td>
+&#x2002;
+122.00
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2011</td>
+<td>
+&#x2002;
+121.51
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 2011</td>
+<td>
+&#x2002;
+120.70
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2011</td>
+<td>
+&#x2002;
+119.30
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2010</td>
+<td>
+&#x2002;
+117.85
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2010</td>
+<td>
+&#x2002;
+115.26
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2010</td>
+<td>
+&#x2002;
+112.52
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2010</td>
+<td>
+&#x2002;
+109.86
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2010</td>
+<td>
+&#x2002;
+107.50
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2010</td>
+<td>
+&#x2002;
+105.22
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2010</td>
+<td>
+&#x2002;
+102.81
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2010</td>
+<td>
+&#x2002;
+99.56
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2010</td>
+<td>
+&#x2002;
+96.48
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2010</td>
+<td>
+&#x2002;
+93.50
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 2010</td>
+<td>
+&#x2002;
+88.76
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2010</td>
+<td>
+&#x2002;
+83.67
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2009</td>
+<td>
+&#x2002;
+78.82
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2009</td>
+<td>
+&#x2002;
+58.91
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2009</td>
+<td>
+&#x2002;
+39.16
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2009</td>
+<td>
+&#x2002;
+19.39
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2009</td>
+<td>
+&#x2002;
+16.81
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2009</td>
+<td>
+&#x2002;
+14.25
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2009</td>
+<td>
+&#x2002;
+11.63
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2009</td>
+<td>
+&#x2002;
+11.39
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2009</td>
+<td>
+&#x2002;
+11.08
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2009</td>
+<td>
+&#x2002;
+10.77
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 2009</td>
+<td>
+&#x2002;
+15.00
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2009</td>
+<td>
+&#x2002;
+19.31
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2008</td>
+<td>
+&#x2002;
+23.64
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2008</td>
+<td>
+&#x2002;
+39.67
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2008</td>
+<td>
+&#x2002;
+54.88
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2008</td>
+<td>
+&#x2002;
+70.14
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2008</td>
+<td>
+&#x2002;
+72.80
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2008</td>
+<td>
+&#x2002;
+75.25
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2008</td>
+<td>
+&#x2002;
+78.40
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2008</td>
+<td>
+&#x2002;
+83.83
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2008</td>
+<td>
+&#x2002;
+89.21
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2008</td>
+<td>
+&#x2002;
+94.45
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 2008</td>
+<td>
+&#x2002;
+98.31
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2008</td>
+<td>
+&#x2002;
+101.65
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2007</td>
+<td>
+&#x2002;
+105.23
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2007</td>
+<td>
+&#x2002;
+111.73
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2007</td>
+<td>
+&#x2002;
+119.01
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2007</td>
+<td>
+&#x2002;
+125.90
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2007</td>
+<td>
+&#x2002;
+129.63
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2007</td>
+<td>
+&#x2002;
+132.77
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2007</td>
+<td>
+&#x2002;
+136.11
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2007</td>
+<td>
+&#x2002;
+135.43
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2007</td>
+<td>
+&#x2002;
+135.30
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2007</td>
+<td>
+&#x2002;
+135.22
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 2007</td>
+<td>
+&#x2002;
+135.56
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2007</td>
+<td>
+&#x2002;
+135.38
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2006</td>
+<td>
+&#x2002;
+134.89
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2006</td>
+<td>
+&#x2002;
+133.46
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2006</td>
+<td>
+&#x2002;
+131.64
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2006</td>
+<td>
+&#x2002;
+129.32
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2006</td>
+<td>
+&#x2002;
+126.46
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2006</td>
+<td>
+&#x2002;
+124.47
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2006</td>
+<td>
+&#x2002;
+122.60
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2006</td>
+<td>
+&#x2002;
+121.84
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2006</td>
+<td>
+&#x2002;
+121.44
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2006</td>
+<td>
+&#x2002;
+121.46
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 2006</td>
+<td>
+&#x2002;
+120.54
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2006</td>
+<td>
+&#x2002;
+119.19
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2005</td>
+<td>
+&#x2002;
+118.50
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2005</td>
+<td>
+&#x2002;
+116.12
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2005</td>
+<td>
+&#x2002;
+113.31
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2005</td>
+<td>
+&#x2002;
+111.66
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2005</td>
+<td>
+&#x2002;
+111.20
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2005</td>
+<td>
+&#x2002;
+109.94
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2005</td>
+<td>
+&#x2002;
+108.62
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2005</td>
+<td>
+&#x2002;
+106.93
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2005</td>
+<td>
+&#x2002;
+105.08
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2005</td>
+<td>
+&#x2002;
+104.04
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 2005</td>
+<td>
+&#x2002;
+103.88
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2005</td>
+<td>
+&#x2002;
+103.51
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2004</td>
+<td>
+&#x2002;
+102.75
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2004</td>
+<td>
+&#x2002;
+101.92
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2004</td>
+<td>
+&#x2002;
+101.52
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2004</td>
+<td>
+&#x2002;
+101.59
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2004</td>
+<td>
+&#x2002;
+100.86
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2004</td>
+<td>
+&#x2002;
+99.96
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2004</td>
+<td>
+&#x2002;
+98.85
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2004</td>
+<td>
+&#x2002;
+96.72
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2004</td>
+<td>
+&#x2002;
+94.83
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2004</td>
+<td>
+&#x2002;
+92.67
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 2004</td>
+<td>
+&#x2002;
+91.31
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2004</td>
+<td>
+&#x2002;
+89.85
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2003</td>
+<td>
+&#x2002;
+88.32
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2003</td>
+<td>
+&#x2002;
+82.09
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2003</td>
+<td>
+&#x2002;
+75.76
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2003</td>
+<td>
+&#x2002;
+69.57
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2003</td>
+<td>
+&#x2002;
+67.36
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2003</td>
+<td>
+&#x2002;
+65.18
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2003</td>
+<td>
+&#x2002;
+62.81
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2003</td>
+<td>
+&#x2002;
+60.31
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2003</td>
+<td>
+&#x2002;
+57.65
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2003</td>
+<td>
+&#x2002;
+54.97
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 2003</td>
+<td>
+&#x2002;
+53.64
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2003</td>
+<td>
+&#x2002;
+52.38
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2002</td>
+<td>
+&#x2002;
+50.93
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2002</td>
+<td>
+&#x2002;
+52.32
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2002</td>
+<td>
+&#x2002;
+53.83
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2002</td>
+<td>
+&#x2002;
+55.42
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2002</td>
+<td>
+&#x2002;
+53.48
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2002</td>
+<td>
+&#x2002;
+51.62
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2002</td>
+<td>
+&#x2002;
+49.64
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2002</td>
+<td>
+&#x2002;
+48.40
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2002</td>
+<td>
+&#x2002;
+47.14
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2002</td>
+<td>
+&#x2002;
+46.13
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 2002</td>
+<td>
+&#x2002;
+46.39
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2002</td>
+<td>
+&#x2002;
+46.56
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2001</td>
+<td>
+&#x2002;
+46.66
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2001</td>
+<td>
+&#x2002;
+48.75
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2001</td>
+<td>
+&#x2002;
+50.94
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2001</td>
+<td>
+&#x2002;
+53.02
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2001</td>
+<td>
+&#x2002;
+58.58
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2001</td>
+<td>
+&#x2002;
+63.90
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2001</td>
+<td>
+&#x2002;
+69.02
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2001</td>
+<td>
+&#x2002;
+74.56
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2001</td>
+<td>
+&#x2002;
+80.34
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2001</td>
+<td>
+&#x2002;
+86.12
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 2001</td>
+<td>
+&#x2002;
+89.21
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2001</td>
+<td>
+&#x2002;
+92.46
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 2000</td>
+<td>
+&#x2002;
+95.96
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 2000</td>
+<td>
+&#x2002;
+98.27
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 2000</td>
+<td>
+&#x2002;
+100.70
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 2000</td>
+<td>
+&#x2002;
+103.24
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 2000</td>
+<td>
+&#x2002;
+102.63
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 2000</td>
+<td>
+&#x2002;
+101.49
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 2000</td>
+<td>
+&#x2002;
+100.57
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 2000</td>
+<td>
+&#x2002;
+100.47
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 2000</td>
+<td>
+&#x2002;
+99.96
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 2000</td>
+<td>
+&#x2002;
+99.39
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 2000</td>
+<td>
+&#x2002;
+98.38
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 2000</td>
+<td>
+&#x2002;
+97.13
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1999</td>
+<td>
+&#x2002;
+95.58
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1999</td>
+<td>
+&#x2002;
+92.80
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1999</td>
+<td>
+&#x2002;
+90.07
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1999</td>
+<td>
+&#x2002;
+87.44
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1999</td>
+<td>
+&#x2002;
+85.90
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1999</td>
+<td>
+&#x2002;
+84.14
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1999</td>
+<td>
+&#x2002;
+82.42
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1999</td>
+<td>
+&#x2002;
+80.65
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1999</td>
+<td>
+&#x2002;
+78.89
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1999</td>
+<td>
+&#x2002;
+77.68
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1999</td>
+<td>
+&#x2002;
+77.46
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1999</td>
+<td>
+&#x2002;
+77.10
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1998</td>
+<td>
+&#x2002;
+76.84
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1998</td>
+<td>
+&#x2002;
+77.05
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1998</td>
+<td>
+&#x2002;
+77.30
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1998</td>
+<td>
+&#x2002;
+77.75
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1998</td>
+<td>
+&#x2002;
+78.45
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1998</td>
+<td>
+&#x2002;
+79.14
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1998</td>
+<td>
+&#x2002;
+79.84
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1998</td>
+<td>
+&#x2002;
+80.33
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1998</td>
+<td>
+&#x2002;
+80.87
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1998</td>
+<td>
+&#x2002;
+81.41
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1998</td>
+<td>
+&#x2002;
+81.68
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1998</td>
+<td>
+&#x2002;
+81.96
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1997</td>
+<td>
+&#x2002;
+82.24
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1997</td>
+<td>
+&#x2002;
+82.77
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1997</td>
+<td>
+&#x2002;
+83.35
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1997</td>
+<td>
+&#x2002;
+84.19
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1997</td>
+<td>
+&#x2002;
+84.34
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1997</td>
+<td>
+&#x2002;
+84.43
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1997</td>
+<td>
+&#x2002;
+84.48
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1997</td>
+<td>
+&#x2002;
+84.37
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1997</td>
+<td>
+&#x2002;
+84.10
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1997</td>
+<td>
+&#x2002;
+83.99
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1997</td>
+<td>
+&#x2002;
+83.15
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1997</td>
+<td>
+&#x2002;
+82.35
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1996</td>
+<td>
+&#x2002;
+81.55
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1996</td>
+<td>
+&#x2002;
+79.63
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1996</td>
+<td>
+&#x2002;
+77.87
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1996</td>
+<td>
+&#x2002;
+76.19
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1996</td>
+<td>
+&#x2002;
+75.66
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1996</td>
+<td>
+&#x2002;
+75.03
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1996</td>
+<td>
+&#x2002;
+74.40
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1996</td>
+<td>
+&#x2002;
+73.83
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1996</td>
+<td>
+&#x2002;
+73.35
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1996</td>
+<td>
+&#x2002;
+73.01
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1996</td>
+<td>
+&#x2002;
+73.33
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1996</td>
+<td>
+&#x2002;
+73.51
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1995</td>
+<td>
+&#x2002;
+73.88
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1995</td>
+<td>
+&#x2002;
+74.72
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1995</td>
+<td>
+&#x2002;
+75.55
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1995</td>
+<td>
+&#x2002;
+76.69
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1995</td>
+<td>
+&#x2002;
+76.29
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1995</td>
+<td>
+&#x2002;
+75.94
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1995</td>
+<td>
+&#x2002;
+75.40
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1995</td>
+<td>
+&#x2002;
+74.17
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1995</td>
+<td>
+&#x2002;
+72.94
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1995</td>
+<td>
+&#x2002;
+71.80
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1995</td>
+<td>
+&#x2002;
+70.60
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1995</td>
+<td>
+&#x2002;
+69.43
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1994</td>
+<td>
+&#x2002;
+68.26
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1994</td>
+<td>
+&#x2002;
+65.83
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1994</td>
+<td>
+&#x2002;
+63.48
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1994</td>
+<td>
+&#x2002;
+61.09
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1994</td>
+<td>
+&#x2002;
+59.66
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1994</td>
+<td>
+&#x2002;
+58.31
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1994</td>
+<td>
+&#x2002;
+56.86
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1994</td>
+<td>
+&#x2002;
+55.18
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1994</td>
+<td>
+&#x2002;
+53.33
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1994</td>
+<td>
+&#x2002;
+51.52
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1994</td>
+<td>
+&#x2002;
+51.08
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1994</td>
+<td>
+&#x2002;
+50.63
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1993</td>
+<td>
+&#x2002;
+50.14
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1993</td>
+<td>
+&#x2002;
+49.01
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1993</td>
+<td>
+&#x2002;
+47.91
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1993</td>
+<td>
+&#x2002;
+46.97
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1993</td>
+<td>
+&#x2002;
+46.24
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1993</td>
+<td>
+&#x2002;
+45.54
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1993</td>
+<td>
+&#x2002;
+44.70
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1993</td>
+<td>
+&#x2002;
+45.16
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1993</td>
+<td>
+&#x2002;
+45.62
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1993</td>
+<td>
+&#x2002;
+46.14
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1993</td>
+<td>
+&#x2002;
+45.72
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1993</td>
+<td>
+&#x2002;
+45.29
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1992</td>
+<td>
+&#x2002;
+44.93
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1992</td>
+<td>
+&#x2002;
+44.07
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1992</td>
+<td>
+&#x2002;
+43.31
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1992</td>
+<td>
+&#x2002;
+42.64
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1992</td>
+<td>
+&#x2002;
+41.98
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1992</td>
+<td>
+&#x2002;
+41.31
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1992</td>
+<td>
+&#x2002;
+40.61
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1992</td>
+<td>
+&#x2002;
+40.07
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1992</td>
+<td>
+&#x2002;
+39.44
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1992</td>
+<td>
+&#x2002;
+38.81
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1992</td>
+<td>
+&#x2002;
+38.83
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1992</td>
+<td>
+&#x2002;
+38.80
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1991</td>
+<td>
+&#x2002;
+38.67
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1991</td>
+<td>
+&#x2002;
+40.20
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1991</td>
+<td>
+&#x2002;
+41.81
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1991</td>
+<td>
+&#x2002;
+43.37
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1991</td>
+<td>
+&#x2002;
+44.86
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1991</td>
+<td>
+&#x2002;
+46.29
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1991</td>
+<td>
+&#x2002;
+47.66
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1991</td>
+<td>
+&#x2002;
+49.06
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1991</td>
+<td>
+&#x2002;
+50.46
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1991</td>
+<td>
+&#x2002;
+51.80
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1991</td>
+<td>
+&#x2002;
+52.21
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1991</td>
+<td>
+&#x2002;
+52.62
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1990</td>
+<td>
+&#x2002;
+53.26
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1990</td>
+<td>
+&#x2002;
+53.60
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1990</td>
+<td>
+&#x2002;
+54.05
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1990</td>
+<td>
+&#x2002;
+54.71
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1990</td>
+<td>
+&#x2002;
+54.76
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1990</td>
+<td>
+&#x2002;
+54.86
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1990</td>
+<td>
+&#x2002;
+54.66
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1990</td>
+<td>
+&#x2002;
+55.31
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1990</td>
+<td>
+&#x2002;
+55.79
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1990</td>
+<td>
+&#x2002;
+56.23
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1990</td>
+<td>
+&#x2002;
+57.58
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1990</td>
+<td>
+&#x2002;
+58.90
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1989</td>
+<td>
+&#x2002;
+60.57
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1989</td>
+<td>
+&#x2002;
+61.39
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1989</td>
+<td>
+&#x2002;
+62.26
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1989</td>
+<td>
+&#x2002;
+63.29
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1989</td>
+<td>
+&#x2002;
+64.86
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1989</td>
+<td>
+&#x2002;
+66.33
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1989</td>
+<td>
+&#x2002;
+67.87
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1989</td>
+<td>
+&#x2002;
+67.80
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1989</td>
+<td>
+&#x2002;
+67.95
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1989</td>
+<td>
+&#x2002;
+68.16
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1989</td>
+<td>
+&#x2002;
+67.44
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1989</td>
+<td>
+&#x2002;
+66.61
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1988</td>
+<td>
+&#x2002;
+65.82
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1988</td>
+<td>
+&#x2002;
+65.00
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1988</td>
+<td>
+&#x2002;
+64.10
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1988</td>
+<td>
+&#x2002;
+63.36
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1988</td>
+<td>
+&#x2002;
+62.80
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1988</td>
+<td>
+&#x2002;
+62.07
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1988</td>
+<td>
+&#x2002;
+61.33
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1988</td>
+<td>
+&#x2002;
+58.67
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1988</td>
+<td>
+&#x2002;
+55.94
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1988</td>
+<td>
+&#x2002;
+53.29
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1988</td>
+<td>
+&#x2002;
+52.47
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1988</td>
+<td>
+&#x2002;
+51.56
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1987</td>
+<td>
+&#x2002;
+50.64
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1987</td>
+<td>
+&#x2002;
+49.06
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1987</td>
+<td>
+&#x2002;
+47.52
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1987</td>
+<td>
+&#x2002;
+46.06
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1987</td>
+<td>
+&#x2002;
+44.90
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1987</td>
+<td>
+&#x2002;
+43.72
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1987</td>
+<td>
+&#x2002;
+42.43
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1987</td>
+<td>
+&#x2002;
+43.25
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1987</td>
+<td>
+&#x2002;
+44.07
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1987</td>
+<td>
+&#x2002;
+44.98
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1987</td>
+<td>
+&#x2002;
+44.57
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1987</td>
+<td>
+&#x2002;
+44.11
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1986</td>
+<td>
+&#x2002;
+43.76
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1986</td>
+<td>
+&#x2002;
+44.17
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1986</td>
+<td>
+&#x2002;
+44.59
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1986</td>
+<td>
+&#x2002;
+45.00
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1986</td>
+<td>
+&#x2002;
+45.06
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1986</td>
+<td>
+&#x2002;
+45.00
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1986</td>
+<td>
+&#x2002;
+44.86
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1986</td>
+<td>
+&#x2002;
+44.92
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1986</td>
+<td>
+&#x2002;
+44.84
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1986</td>
+<td>
+&#x2002;
+44.57
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1986</td>
+<td>
+&#x2002;
+44.46
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1986</td>
+<td>
+&#x2002;
+44.43
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1985</td>
+<td>
+&#x2002;
+44.64
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1985</td>
+<td>
+&#x2002;
+45.40
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1985</td>
+<td>
+&#x2002;
+46.16
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1985</td>
+<td>
+&#x2002;
+46.96
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1985</td>
+<td>
+&#x2002;
+47.49
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1985</td>
+<td>
+&#x2002;
+47.97
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1985</td>
+<td>
+&#x2002;
+48.45
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1985</td>
+<td>
+&#x2002;
+49.39
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1985</td>
+<td>
+&#x2002;
+50.39
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1985</td>
+<td>
+&#x2002;
+51.44
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1985</td>
+<td>
+&#x2002;
+51.90
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1985</td>
+<td>
+&#x2002;
+52.41
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1984</td>
+<td>
+&#x2002;
+52.77
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1984</td>
+<td>
+&#x2002;
+52.69
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1984</td>
+<td>
+&#x2002;
+52.60
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1984</td>
+<td>
+&#x2002;
+52.67
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1984</td>
+<td>
+&#x2002;
+52.54
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1984</td>
+<td>
+&#x2002;
+52.35
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1984</td>
+<td>
+&#x2002;
+52.17
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1984</td>
+<td>
+&#x2002;
+51.31
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1984</td>
+<td>
+&#x2002;
+50.44
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1984</td>
+<td>
+&#x2002;
+49.67
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1984</td>
+<td>
+&#x2002;
+48.43
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1984</td>
+<td>
+&#x2002;
+47.32
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1983</td>
+<td>
+&#x2002;
+46.25
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1983</td>
+<td>
+&#x2002;
+45.50
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1983</td>
+<td>
+&#x2002;
+44.78
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1983</td>
+<td>
+&#x2002;
+44.11
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1983</td>
+<td>
+&#x2002;
+43.54
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1983</td>
+<td>
+&#x2002;
+42.88
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1983</td>
+<td>
+&#x2002;
+42.26
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1983</td>
+<td>
+&#x2002;
+42.19
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1983</td>
+<td>
+&#x2002;
+42.26
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1983</td>
+<td>
+&#x2002;
+42.37
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1983</td>
+<td>
+&#x2002;
+42.62
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1983</td>
+<td>
+&#x2002;
+42.91
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1982</td>
+<td>
+&#x2002;
+43.25
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1982</td>
+<td>
+&#x2002;
+44.12
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1982</td>
+<td>
+&#x2002;
+45.07
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1982</td>
+<td>
+&#x2002;
+46.26
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1982</td>
+<td>
+&#x2002;
+47.04
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1982</td>
+<td>
+&#x2002;
+47.84
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1982</td>
+<td>
+&#x2002;
+48.78
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1982</td>
+<td>
+&#x2002;
+50.14
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1982</td>
+<td>
+&#x2002;
+51.37
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1982</td>
+<td>
+&#x2002;
+52.34
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1982</td>
+<td>
+&#x2002;
+52.93
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1982</td>
+<td>
+&#x2002;
+53.75
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1981</td>
+<td>
+&#x2002;
+54.57
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1981</td>
+<td>
+&#x2002;
+54.64
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1981</td>
+<td>
+&#x2002;
+54.71
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1981</td>
+<td>
+&#x2002;
+54.72
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1981</td>
+<td>
+&#x2002;
+54.93
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1981</td>
+<td>
+&#x2002;
+55.04
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1981</td>
+<td>
+&#x2002;
+55.33
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1981</td>
+<td>
+&#x2002;
+55.29
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1981</td>
+<td>
+&#x2002;
+55.18
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1981</td>
+<td>
+&#x2002;
+55.02
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1981</td>
+<td>
+&#x2002;
+55.70
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1981</td>
+<td>
+&#x2002;
+56.58
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1980</td>
+<td>
+&#x2002;
+57.35
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1980</td>
+<td>
+&#x2002;
+57.65
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1980</td>
+<td>
+&#x2002;
+57.89
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1980</td>
+<td>
+&#x2002;
+58.20
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1980</td>
+<td>
+&#x2002;
+59.09
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1980</td>
+<td>
+&#x2002;
+59.93
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1980</td>
+<td>
+&#x2002;
+60.33
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1980</td>
+<td>
+&#x2002;
+61.47
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1980</td>
+<td>
+&#x2002;
+62.56
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1980</td>
+<td>
+&#x2002;
+63.75
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1980</td>
+<td>
+&#x2002;
+64.11
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1980</td>
+<td>
+&#x2002;
+64.40
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1979</td>
+<td>
+&#x2002;
+64.70
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1979</td>
+<td>
+&#x2002;
+65.04
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1979</td>
+<td>
+&#x2002;
+65.31
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1979</td>
+<td>
+&#x2002;
+65.49
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1979</td>
+<td>
+&#x2002;
+65.22
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1979</td>
+<td>
+&#x2002;
+64.86
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1979</td>
+<td>
+&#x2002;
+64.57
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1979</td>
+<td>
+&#x2002;
+64.24
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1979</td>
+<td>
+&#x2002;
+63.98
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1979</td>
+<td>
+&#x2002;
+63.63
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1979</td>
+<td>
+&#x2002;
+62.71
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1979</td>
+<td>
+&#x2002;
+61.87
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1978</td>
+<td>
+&#x2002;
+60.82
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1978</td>
+<td>
+&#x2002;
+59.84
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1978</td>
+<td>
+&#x2002;
+58.84
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1978</td>
+<td>
+&#x2002;
+58.10
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1978</td>
+<td>
+&#x2002;
+57.97
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1978</td>
+<td>
+&#x2002;
+57.66
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1978</td>
+<td>
+&#x2002;
+57.52
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1978</td>
+<td>
+&#x2002;
+57.61
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1978</td>
+<td>
+&#x2002;
+57.61
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1978</td>
+<td>
+&#x2002;
+57.52
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1978</td>
+<td>
+&#x2002;
+57.92
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1978</td>
+<td>
+&#x2002;
+58.24
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1977</td>
+<td>
+&#x2002;
+58.56
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1977</td>
+<td>
+&#x2002;
+58.43
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1977</td>
+<td>
+&#x2002;
+58.39
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1977</td>
+<td>
+&#x2002;
+58.25
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1977</td>
+<td>
+&#x2002;
+57.91
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1977</td>
+<td>
+&#x2002;
+57.57
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1977</td>
+<td>
+&#x2002;
+57.33
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1977</td>
+<td>
+&#x2002;
+57.08
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1977</td>
+<td>
+&#x2002;
+56.73
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1977</td>
+<td>
+&#x2002;
+56.58
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1977</td>
+<td>
+&#x2002;
+56.64
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1977</td>
+<td>
+&#x2002;
+56.90
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1976</td>
+<td>
+&#x2002;
+56.86
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1976</td>
+<td>
+&#x2002;
+56.37
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1976</td>
+<td>
+&#x2002;
+55.77
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1976</td>
+<td>
+&#x2002;
+55.37
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1976</td>
+<td>
+&#x2002;
+54.98
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1976</td>
+<td>
+&#x2002;
+54.68
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1976</td>
+<td>
+&#x2002;
+54.38
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1976</td>
+<td>
+&#x2002;
+53.51
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1976</td>
+<td>
+&#x2002;
+52.72
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1976</td>
+<td>
+&#x2002;
+51.74
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1976</td>
+<td>
+&#x2002;
+50.43
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1976</td>
+<td>
+&#x2002;
+49.21
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1975</td>
+<td>
+&#x2002;
+47.90
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1975</td>
+<td>
+&#x2002;
+47.67
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1975</td>
+<td>
+&#x2002;
+47.61
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1975</td>
+<td>
+&#x2002;
+47.46
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1975</td>
+<td>
+&#x2002;
+48.14
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1975</td>
+<td>
+&#x2002;
+48.63
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1975</td>
+<td>
+&#x2002;
+49.59
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1975</td>
+<td>
+&#x2002;
+50.99
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1975</td>
+<td>
+&#x2002;
+52.31
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1975</td>
+<td>
+&#x2002;
+53.55
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1975</td>
+<td>
+&#x2002;
+54.68
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1975</td>
+<td>
+&#x2002;
+56.04
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1974</td>
+<td>
+&#x2002;
+57.20
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1974</td>
+<td>
+&#x2002;
+58.12
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1974</td>
+<td>
+&#x2002;
+59.06
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1974</td>
+<td>
+&#x2002;
+60.12
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1974</td>
+<td>
+&#x2002;
+60.02
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1974</td>
+<td>
+&#x2002;
+59.92
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1974</td>
+<td>
+&#x2002;
+59.57
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1974</td>
+<td>
+&#x2002;
+59.19
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1974</td>
+<td>
+&#x2002;
+59.04
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1974</td>
+<td>
+&#x2002;
+58.41
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1974</td>
+<td>
+&#x2002;
+58.68
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1974</td>
+<td>
+&#x2002;
+58.96
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1973</td>
+<td>
+&#x2002;
+58.98
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1973</td>
+<td>
+&#x2002;
+58.23
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1973</td>
+<td>
+&#x2002;
+57.47
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1973</td>
+<td>
+&#x2002;
+56.82
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1973</td>
+<td>
+&#x2002;
+55.81
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1973</td>
+<td>
+&#x2002;
+55.66
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1973</td>
+<td>
+&#x2002;
+54.63
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1973</td>
+<td>
+&#x2002;
+53.91
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1973</td>
+<td>
+&#x2002;
+53.18
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1973</td>
+<td>
+&#x2002;
+52.45
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1973</td>
+<td>
+&#x2002;
+51.95
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1973</td>
+<td>
+&#x2002;
+51.32
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1972</td>
+<td>
+&#x2002;
+50.45
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1972</td>
+<td>
+&#x2002;
+49.83
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1972</td>
+<td>
+&#x2002;
+49.21
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1972</td>
+<td>
+&#x2002;
+48.70
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1972</td>
+<td>
+&#x2002;
+48.37
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1972</td>
+<td>
+&#x2002;
+48.03
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1972</td>
+<td>
+&#x2002;
+47.81
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1972</td>
+<td>
+&#x2002;
+47.50
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1972</td>
+<td>
+&#x2002;
+47.18
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1972</td>
+<td>
+&#x2002;
+46.87
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1972</td>
+<td>
+&#x2002;
+46.68
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1972</td>
+<td>
+&#x2002;
+46.61
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1971</td>
+<td>
+&#x2002;
+46.31
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1971</td>
+<td>
+&#x2002;
+45.81
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1971</td>
+<td>
+&#x2002;
+45.07
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1971</td>
+<td>
+&#x2002;
+44.45
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1971</td>
+<td>
+&#x2002;
+44.14
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1971</td>
+<td>
+&#x2002;
+43.95
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1971</td>
+<td>
+&#x2002;
+43.76
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1971</td>
+<td>
+&#x2002;
+43.81
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1971</td>
+<td>
+&#x2002;
+43.75
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1971</td>
+<td>
+&#x2002;
+43.58
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1971</td>
+<td>
+&#x2002;
+43.44
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1971</td>
+<td>
+&#x2002;
+43.30
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1970</td>
+<td>
+&#x2002;
+43.04
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1970</td>
+<td>
+&#x2002;
+43.91
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1970</td>
+<td>
+&#x2002;
+44.78
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1970</td>
+<td>
+&#x2002;
+45.66
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1970</td>
+<td>
+&#x2002;
+46.35
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1970</td>
+<td>
+&#x2002;
+46.81
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1970</td>
+<td>
+&#x2002;
+47.51
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1970</td>
+<td>
+&#x2002;
+48.07
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1970</td>
+<td>
+&#x2002;
+48.52
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1970</td>
+<td>
+&#x2002;
+49.22
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1970</td>
+<td>
+&#x2002;
+49.92
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1970</td>
+<td>
+&#x2002;
+50.62
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1969</td>
+<td>
+&#x2002;
+51.20
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1969</td>
+<td>
+&#x2002;
+51.80
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1969</td>
+<td>
+&#x2002;
+52.41
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1969</td>
+<td>
+&#x2002;
+53.02
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1969</td>
+<td>
+&#x2002;
+53.01
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1969</td>
+<td>
+&#x2002;
+53.15
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1969</td>
+<td>
+&#x2002;
+53.29
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1969</td>
+<td>
+&#x2002;
+53.52
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1969</td>
+<td>
+&#x2002;
+53.60
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1969</td>
+<td>
+&#x2002;
+53.84
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1969</td>
+<td>
+&#x2002;
+54.10
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1969</td>
+<td>
+&#x2002;
+54.22
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1968</td>
+<td>
+&#x2002;
+54.18
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1968</td>
+<td>
+&#x2002;
+54.02
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1968</td>
+<td>
+&#x2002;
+53.86
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1968</td>
+<td>
+&#x2002;
+53.85
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1968</td>
+<td>
+&#x2002;
+53.72
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1968</td>
+<td>
+&#x2002;
+53.59
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1968</td>
+<td>
+&#x2002;
+53.61
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1968</td>
+<td>
+&#x2002;
+53.50
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1968</td>
+<td>
+&#x2002;
+53.23
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1968</td>
+<td>
+&#x2002;
+52.96
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1968</td>
+<td>
+&#x2002;
+52.76
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1968</td>
+<td>
+&#x2002;
+52.56
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1967</td>
+<td>
+&#x2002;
+52.51
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1967</td>
+<td>
+&#x2002;
+52.56
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1967</td>
+<td>
+&#x2002;
+52.62
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1967</td>
+<td>
+&#x2002;
+52.68
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1967</td>
+<td>
+&#x2002;
+52.93
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1967</td>
+<td>
+&#x2002;
+53.19
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1967</td>
+<td>
+&#x2002;
+53.45
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1967</td>
+<td>
+&#x2002;
+54.02
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1967</td>
+<td>
+&#x2002;
+54.58
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1967</td>
+<td>
+&#x2002;
+55.15
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1967</td>
+<td>
+&#x2002;
+55.66
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1967</td>
+<td>
+&#x2002;
+56.00
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1966</td>
+<td>
+&#x2002;
+56.34
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1966</td>
+<td>
+&#x2002;
+56.20
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1966</td>
+<td>
+&#x2002;
+56.06
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1966</td>
+<td>
+&#x2002;
+56.27
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1966</td>
+<td>
+&#x2002;
+56.10
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1966</td>
+<td>
+&#x2002;
+56.28
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1966</td>
+<td>
+&#x2002;
+56.28
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1966</td>
+<td>
+&#x2002;
+56.04
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1966</td>
+<td>
+&#x2002;
+55.62
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1966</td>
+<td>
+&#x2002;
+55.55
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1966</td>
+<td>
+&#x2002;
+55.21
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1966</td>
+<td>
+&#x2002;
+55.03
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1965</td>
+<td>
+&#x2002;
+54.50
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1965</td>
+<td>
+&#x2002;
+53.94
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1965</td>
+<td>
+&#x2002;
+53.20
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1965</td>
+<td>
+&#x2002;
+52.63
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1965</td>
+<td>
+&#x2002;
+52.14
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1965</td>
+<td>
+&#x2002;
+51.64
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1965</td>
+<td>
+&#x2002;
+51.15
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1965</td>
+<td>
+&#x2002;
+50.91
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1965</td>
+<td>
+&#x2002;
+50.34
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1965</td>
+<td>
+&#x2002;
+49.93
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1965</td>
+<td>
+&#x2002;
+49.63
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1965</td>
+<td>
+&#x2002;
+49.17
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1964</td>
+<td>
+&#x2002;
+48.70
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1964</td>
+<td>
+&#x2002;
+48.42
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1964</td>
+<td>
+&#x2002;
+48.29
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1964</td>
+<td>
+&#x2002;
+48.00
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1964</td>
+<td>
+&#x2002;
+47.65
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1964</td>
+<td>
+&#x2002;
+47.00
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1964</td>
+<td>
+&#x2002;
+46.65
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1964</td>
+<td>
+&#x2002;
+46.26
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1964</td>
+<td>
+&#x2002;
+45.72
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1964</td>
+<td>
+&#x2002;
+45.18
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1964</td>
+<td>
+&#x2002;
+44.60
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1964</td>
+<td>
+&#x2002;
+44.02
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1963</td>
+<td>
+&#x2002;
+43.45
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1963</td>
+<td>
+&#x2002;
+43.37
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1963</td>
+<td>
+&#x2002;
+43.15
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1963</td>
+<td>
+&#x2002;
+43.08
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1963</td>
+<td>
+&#x2002;
+42.64
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1963</td>
+<td>
+&#x2002;
+42.21
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1963</td>
+<td>
+&#x2002;
+41.91
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1963</td>
+<td>
+&#x2002;
+41.57
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1963</td>
+<td>
+&#x2002;
+41.10
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1963</td>
+<td>
+&#x2002;
+40.62
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1963</td>
+<td>
+&#x2002;
+40.61
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1963</td>
+<td>
+&#x2002;
+40.46
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1962</td>
+<td>
+&#x2002;
+40.32
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1962</td>
+<td>
+&#x2002;
+39.80
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1962</td>
+<td>
+&#x2002;
+39.29
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1962</td>
+<td>
+&#x2002;
+38.78
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1962</td>
+<td>
+&#x2002;
+38.69
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1962</td>
+<td>
+&#x2002;
+38.47
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1962</td>
+<td>
+&#x2002;
+38.37
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1962</td>
+<td>
+&#x2002;
+38.00
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1962</td>
+<td>
+&#x2002;
+37.63
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1962</td>
+<td>
+&#x2002;
+37.39
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1962</td>
+<td>
+&#x2002;
+36.72
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1962</td>
+<td>
+&#x2002;
+36.18
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1961</td>
+<td>
+&#x2002;
+35.51
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1961</td>
+<td>
+&#x2002;
+34.99
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1961</td>
+<td>
+&#x2002;
+34.47
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1961</td>
+<td>
+&#x2002;
+33.95
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1961</td>
+<td>
+&#x2002;
+33.99
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1961</td>
+<td>
+&#x2002;
+33.80
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1961</td>
+<td>
+&#x2002;
+33.96
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1961</td>
+<td>
+&#x2002;
+34.18
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1961</td>
+<td>
+&#x2002;
+34.40
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1961</td>
+<td>
+&#x2002;
+34.63
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1961</td>
+<td>
+&#x2002;
+35.30
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1961</td>
+<td>
+&#x2002;
+35.97
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1960</td>
+<td>
+&#x2002;
+36.65
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1960</td>
+<td>
+&#x2002;
+36.65
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1960</td>
+<td>
+&#x2002;
+36.65
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1960</td>
+<td>
+&#x2002;
+36.89
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1960</td>
+<td>
+&#x2002;
+36.86
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1960</td>
+<td>
+&#x2002;
+36.82
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1960</td>
+<td>
+&#x2002;
+36.78
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1960</td>
+<td>
+&#x2002;
+37.40
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1960</td>
+<td>
+&#x2002;
+37.89
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1960</td>
+<td>
+&#x2002;
+38.51
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1960</td>
+<td>
+&#x2002;
+38.51
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1960</td>
+<td>
+&#x2002;
+38.64
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1959</td>
+<td>
+&#x2002;
+38.51
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1959</td>
+<td>
+&#x2002;
+38.66
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1959</td>
+<td>
+&#x2002;
+38.81
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1959</td>
+<td>
+&#x2002;
+39.09
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1959</td>
+<td>
+&#x2002;
+39.11
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1959</td>
+<td>
+&#x2002;
+39.00
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1959</td>
+<td>
+&#x2002;
+39.02
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1959</td>
+<td>
+&#x2002;
+38.04
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1959</td>
+<td>
+&#x2002;
+36.93
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1959</td>
+<td>
+&#x2002;
+35.94
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1959</td>
+<td>
+&#x2002;
+35.09
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1959</td>
+<td>
+&#x2002;
+34.12
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1958</td>
+<td>
+&#x2002;
+33.40
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1958</td>
+<td>
+&#x2002;
+33.24
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1958</td>
+<td>
+&#x2002;
+33.32
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1958</td>
+<td>
+&#x2002;
+33.28
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1958</td>
+<td>
+&#x2002;
+33.47
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1958</td>
+<td>
+&#x2002;
+33.55
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1958</td>
+<td>
+&#x2002;
+33.86
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1958</td>
+<td>
+&#x2002;
+34.67
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1958</td>
+<td>
+&#x2002;
+35.48
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1958</td>
+<td>
+&#x2002;
+36.41
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1958</td>
+<td>
+&#x2002;
+37.56
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1958</td>
+<td>
+&#x2002;
+38.46
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1957</td>
+<td>
+&#x2002;
+39.63
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1957</td>
+<td>
+&#x2002;
+40.02
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1957</td>
+<td>
+&#x2002;
+40.55
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1957</td>
+<td>
+&#x2002;
+40.95
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1957</td>
+<td>
+&#x2002;
+40.75
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1957</td>
+<td>
+&#x2002;
+40.55
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1957</td>
+<td>
+&#x2002;
+40.64
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1957</td>
+<td>
+&#x2002;
+40.71
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1957</td>
+<td>
+&#x2002;
+40.78
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1957</td>
+<td>
+&#x2002;
+40.84
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1957</td>
+<td>
+&#x2002;
+41.03
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1957</td>
+<td>
+&#x2002;
+41.22
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1956</td>
+<td>
+&#x2002;
+41.26
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1956</td>
+<td>
+&#x2002;
+41.61
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1956</td>
+<td>
+&#x2002;
+41.81
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1956</td>
+<td>
+&#x2002;
+42.17
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1956</td>
+<td>
+&#x2002;
+42.90
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1956</td>
+<td>
+&#x2002;
+43.31
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1956</td>
+<td>
+&#x2002;
+44.20
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1956</td>
+<td>
+&#x2002;
+44.90
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1956</td>
+<td>
+&#x2002;
+45.44
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1956</td>
+<td>
+&#x2002;
+45.98
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1956</td>
+<td>
+&#x2002;
+45.69
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1956</td>
+<td>
+&#x2002;
+45.40
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1955</td>
+<td>
+&#x2002;
+45.11
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1955</td>
+<td>
+&#x2002;
+44.20
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1955</td>
+<td>
+&#x2002;
+43.45
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1955</td>
+<td>
+&#x2002;
+42.71
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1955</td>
+<td>
+&#x2002;
+41.95
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1955</td>
+<td>
+&#x2002;
+41.04
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1955</td>
+<td>
+&#x2002;
+40.27
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1955</td>
+<td>
+&#x2002;
+39.19
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1955</td>
+<td>
+&#x2002;
+38.11
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1955</td>
+<td>
+&#x2002;
+37.02
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1955</td>
+<td>
+&#x2002;
+36.23
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1955</td>
+<td>
+&#x2002;
+35.44
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1954</td>
+<td>
+&#x2002;
+34.65
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1954</td>
+<td>
+&#x2002;
+33.94
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1954</td>
+<td>
+&#x2002;
+33.35
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1954</td>
+<td>
+&#x2002;
+32.77
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1954</td>
+<td>
+&#x2002;
+32.61
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1954</td>
+<td>
+&#x2002;
+32.57
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1954</td>
+<td>
+&#x2002;
+32.53
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1954</td>
+<td>
+&#x2002;
+32.24
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1954</td>
+<td>
+&#x2002;
+32.07
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1954</td>
+<td>
+&#x2002;
+31.66
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1954</td>
+<td>
+&#x2002;
+31.49
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1954</td>
+<td>
+&#x2002;
+31.33
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1953</td>
+<td>
+&#x2002;
+31.16
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1953</td>
+<td>
+&#x2002;
+31.33
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1953</td>
+<td>
+&#x2002;
+31.38
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1953</td>
+<td>
+&#x2002;
+31.66
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1953</td>
+<td>
+&#x2002;
+31.49
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1953</td>
+<td>
+&#x2002;
+31.44
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1953</td>
+<td>
+&#x2002;
+31.28
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1953</td>
+<td>
+&#x2002;
+31.06
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1953</td>
+<td>
+&#x2002;
+30.84
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1953</td>
+<td>
+&#x2002;
+30.51
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1953</td>
+<td>
+&#x2002;
+30.50
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1953</td>
+<td>
+&#x2002;
+30.26
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1952</td>
+<td>
+&#x2002;
+30.02
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1952</td>
+<td>
+&#x2002;
+29.85
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1952</td>
+<td>
+&#x2002;
+29.68
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1952</td>
+<td>
+&#x2002;
+29.52
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1952</td>
+<td>
+&#x2002;
+29.43
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1952</td>
+<td>
+&#x2002;
+29.35
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1952</td>
+<td>
+&#x2002;
+29.49
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1952</td>
+<td>
+&#x2002;
+29.85
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1952</td>
+<td>
+&#x2002;
+30.11
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1952</td>
+<td>
+&#x2002;
+30.47
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1952</td>
+<td>
+&#x2002;
+30.64
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1952</td>
+<td>
+&#x2002;
+30.58
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1951</td>
+<td>
+&#x2002;
+30.75
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1951</td>
+<td>
+&#x2002;
+31.16
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1951</td>
+<td>
+&#x2002;
+31.70
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1951</td>
+<td>
+&#x2002;
+32.12
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1951</td>
+<td>
+&#x2002;
+33.27
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1951</td>
+<td>
+&#x2002;
+34.17
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1951</td>
+<td>
+&#x2002;
+35.07
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1951</td>
+<td>
+&#x2002;
+35.54
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1951</td>
+<td>
+&#x2002;
+36.16
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1951</td>
+<td>
+&#x2002;
+36.63
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1951</td>
+<td>
+&#x2002;
+36.82
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1951</td>
+<td>
+&#x2002;
+37.30
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1950</td>
+<td>
+&#x2002;
+37.94
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1950</td>
+<td>
+&#x2002;
+37.86
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1950</td>
+<td>
+&#x2002;
+37.47
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1950</td>
+<td>
+&#x2002;
+37.23
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1950</td>
+<td>
+&#x2002;
+36.56
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1950</td>
+<td>
+&#x2002;
+36.03
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1950</td>
+<td>
+&#x2002;
+35.64
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1950</td>
+<td>
+&#x2002;
+34.99
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1950</td>
+<td>
+&#x2002;
+34.34
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1950</td>
+<td>
+&#x2002;
+33.54
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1950</td>
+<td>
+&#x2002;
+33.44
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1950</td>
+<td>
+&#x2002;
+33.21
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1949</td>
+<td>
+&#x2002;
+32.83
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1949</td>
+<td>
+&#x2002;
+32.88
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1949</td>
+<td>
+&#x2002;
+33.35
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1949</td>
+<td>
+&#x2002;
+33.40
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1949</td>
+<td>
+&#x2002;
+33.58
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1949</td>
+<td>
+&#x2002;
+33.77
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1949</td>
+<td>
+&#x2002;
+33.53
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1949</td>
+<td>
+&#x2002;
+33.58
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1949</td>
+<td>
+&#x2002;
+33.35
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1949</td>
+<td>
+&#x2002;
+33.40
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1949</td>
+<td>
+&#x2002;
+32.97
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1949</td>
+<td>
+&#x2002;
+32.28
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1948</td>
+<td>
+&#x2002;
+31.73
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1948</td>
+<td>
+&#x2002;
+30.59
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1948</td>
+<td>
+&#x2002;
+29.33
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1948</td>
+<td>
+&#x2002;
+28.22
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1948</td>
+<td>
+&#x2002;
+27.26
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1948</td>
+<td>
+&#x2002;
+26.42
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1948</td>
+<td>
+&#x2002;
+25.77
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1948</td>
+<td>
+&#x2002;
+25.29
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1948</td>
+<td>
+&#x2002;
+24.70
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1948</td>
+<td>
+&#x2002;
+24.40
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1948</td>
+<td>
+&#x2002;
+23.83
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1948</td>
+<td>
+&#x2002;
+23.16
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1947</td>
+<td>
+&#x2002;
+22.98
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1947</td>
+<td>
+&#x2002;
+22.99
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1947</td>
+<td>
+&#x2002;
+22.80
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1947</td>
+<td>
+&#x2002;
+22.51
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1947</td>
+<td>
+&#x2002;
+22.46
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1947</td>
+<td>
+&#x2002;
+22.21
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1947</td>
+<td>
+&#x2002;
+21.86
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1947</td>
+<td>
+&#x2002;
+21.09
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1947</td>
+<td>
+&#x2002;
+20.23
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1947</td>
+<td>
+&#x2002;
+19.37
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1947</td>
+<td>
+&#x2002;
+18.64
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1947</td>
+<td>
+&#x2002;
+17.55
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1946</td>
+<td>
+&#x2002;
+16.46
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1946</td>
+<td>
+&#x2002;
+15.73
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1946</td>
+<td>
+&#x2002;
+15.20
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1946</td>
+<td>
+&#x2002;
+14.57
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1946</td>
+<td>
+&#x2002;
+14.44
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1946</td>
+<td>
+&#x2002;
+14.45
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1946</td>
+<td>
+&#x2002;
+15.00
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1946</td>
+<td>
+&#x2002;
+15.52
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1946</td>
+<td>
+&#x2002;
+15.97
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1946</td>
+<td>
+&#x2002;
+16.42
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1946</td>
+<td>
+&#x2002;
+16.97
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1946</td>
+<td>
+&#x2002;
+17.25
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1945</td>
+<td>
+&#x2002;
+17.62
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1945</td>
+<td>
+&#x2002;
+17.90
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1945</td>
+<td>
+&#x2002;
+18.08
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1945</td>
+<td>
+&#x2002;
+18.27
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1945</td>
+<td>
+&#x2002;
+18.33
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1945</td>
+<td>
+&#x2002;
+18.39
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1945</td>
+<td>
+&#x2002;
+18.45
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1945</td>
+<td>
+&#x2002;
+18.41
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1945</td>
+<td>
+&#x2002;
+18.26
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1945</td>
+<td>
+&#x2002;
+18.01
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1945</td>
+<td>
+&#x2002;
+17.82
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1945</td>
+<td>
+&#x2002;
+17.64
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1944</td>
+<td>
+&#x2002;
+17.45
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1944</td>
+<td>
+&#x2002;
+17.36
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1944</td>
+<td>
+&#x2002;
+17.17
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1944</td>
+<td>
+&#x2002;
+16.98
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1944</td>
+<td>
+&#x2002;
+17.11
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1944</td>
+<td>
+&#x2002;
+17.23
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1944</td>
+<td>
+&#x2002;
+17.46
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1944</td>
+<td>
+&#x2002;
+17.62
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1944</td>
+<td>
+&#x2002;
+17.68
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1944</td>
+<td>
+&#x2002;
+17.85
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1944</td>
+<td>
+&#x2002;
+17.91
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1944</td>
+<td>
+&#x2002;
+17.98
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1943</td>
+<td>
+&#x2002;
+18.04
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1943</td>
+<td>
+&#x2002;
+18.94
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1943</td>
+<td>
+&#x2002;
+19.83
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1943</td>
+<td>
+&#x2002;
+20.73
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1943</td>
+<td>
+&#x2002;
+20.98
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1943</td>
+<td>
+&#x2002;
+20.98
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1943</td>
+<td>
+&#x2002;
+20.99
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1943</td>
+<td>
+&#x2002;
+20.80
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1943</td>
+<td>
+&#x2002;
+20.73
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1943</td>
+<td>
+&#x2002;
+20.77
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1943</td>
+<td>
+&#x2002;
+20.88
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1943</td>
+<td>
+&#x2002;
+20.62
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1942</td>
+<td>
+&#x2002;
+20.35
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1942</td>
+<td>
+&#x2002;
+19.88
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1942</td>
+<td>
+&#x2002;
+19.40
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1942</td>
+<td>
+&#x2002;
+19.03
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1942</td>
+<td>
+&#x2002;
+19.29
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1942</td>
+<td>
+&#x2002;
+19.68
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1942</td>
+<td>
+&#x2002;
+20.08
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1942</td>
+<td>
+&#x2002;
+20.49
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1942</td>
+<td>
+&#x2002;
+21.16
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1942</td>
+<td>
+&#x2002;
+21.71
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1942</td>
+<td>
+&#x2002;
+22.83
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1942</td>
+<td>
+&#x2002;
+23.82
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1941</td>
+<td>
+&#x2002;
+24.99
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1941</td>
+<td>
+&#x2002;
+25.37
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1941</td>
+<td>
+&#x2002;
+25.76
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1941</td>
+<td>
+&#x2002;
+26.32
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1941</td>
+<td>
+&#x2002;
+25.92
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1941</td>
+<td>
+&#x2002;
+25.52
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1941</td>
+<td>
+&#x2002;
+24.76
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1941</td>
+<td>
+&#x2002;
+25.05
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1941</td>
+<td>
+&#x2002;
+24.99
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1941</td>
+<td>
+&#x2002;
+24.93
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1941</td>
+<td>
+&#x2002;
+25.03
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1941</td>
+<td>
+&#x2002;
+24.95
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1940</td>
+<td>
+&#x2002;
+24.87
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1940</td>
+<td>
+&#x2002;
+25.28
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1940</td>
+<td>
+&#x2002;
+25.52
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1940</td>
+<td>
+&#x2002;
+25.76
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1940</td>
+<td>
+&#x2002;
+25.44
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1940</td>
+<td>
+&#x2002;
+25.13
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1940</td>
+<td>
+&#x2002;
+24.63
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1940</td>
+<td>
+&#x2002;
+24.41
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1940</td>
+<td>
+&#x2002;
+24.01
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1940</td>
+<td>
+&#x2002;
+23.62
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1940</td>
+<td>
+&#x2002;
+22.90
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1940</td>
+<td>
+&#x2002;
+22.34
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1939</td>
+<td>
+&#x2002;
+21.47
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1939</td>
+<td>
+&#x2002;
+20.75
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1939</td>
+<td>
+&#x2002;
+20.04
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1939</td>
+<td>
+&#x2002;
+19.18
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1939</td>
+<td>
+&#x2002;
+19.20
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1939</td>
+<td>
+&#x2002;
+18.79
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1939</td>
+<td>
+&#x2002;
+18.39
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1939</td>
+<td>
+&#x2002;
+17.99
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1939</td>
+<td>
+&#x2002;
+17.58
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1939</td>
+<td>
+&#x2002;
+17.06
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1939</td>
+<td>
+&#x2002;
+16.50
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1939</td>
+<td>
+&#x2002;
+15.82
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1938</td>
+<td>
+&#x2002;
+15.27
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1938</td>
+<td>
+&#x2002;
+15.11
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1938</td>
+<td>
+&#x2002;
+14.95
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1938</td>
+<td>
+&#x2002;
+14.68
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1938</td>
+<td>
+&#x2002;
+15.87
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1938</td>
+<td>
+&#x2002;
+17.05
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1938</td>
+<td>
+&#x2002;
+18.24
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1938</td>
+<td>
+&#x2002;
+19.82
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1938</td>
+<td>
+&#x2002;
+21.24
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1938</td>
+<td>
+&#x2002;
+22.97
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1938</td>
+<td>
+&#x2002;
+24.24
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1938</td>
+<td>
+&#x2002;
+25.32
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1937</td>
+<td>
+&#x2002;
+26.21
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1937</td>
+<td>
+&#x2002;
+26.72
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1937</td>
+<td>
+&#x2002;
+27.22
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1937</td>
+<td>
+&#x2002;
+27.91
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1937</td>
+<td>
+&#x2002;
+27.71
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1937</td>
+<td>
+&#x2002;
+27.33
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1937</td>
+<td>
+&#x2002;
+27.13
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1937</td>
+<td>
+&#x2002;
+26.67
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1937</td>
+<td>
+&#x2002;
+26.39
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1937</td>
+<td>
+&#x2002;
+26.10
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1937</td>
+<td>
+&#x2002;
+25.58
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1937</td>
+<td>
+&#x2002;
+24.87
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1936</td>
+<td>
+&#x2002;
+24.33
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1936</td>
+<td>
+&#x2002;
+23.69
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1936</td>
+<td>
+&#x2002;
+23.06
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1936</td>
+<td>
+&#x2002;
+22.42
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1936</td>
+<td>
+&#x2002;
+21.95
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1936</td>
+<td>
+&#x2002;
+21.62
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1936</td>
+<td>
+&#x2002;
+21.30
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1936</td>
+<td>
+&#x2002;
+20.72
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1936</td>
+<td>
+&#x2002;
+19.99
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1936</td>
+<td>
+&#x2002;
+19.26
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1936</td>
+<td>
+&#x2002;
+18.88
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1936</td>
+<td>
+&#x2002;
+18.63
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1935</td>
+<td>
+&#x2002;
+18.39
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1935</td>
+<td>
+&#x2002;
+18.39
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1935</td>
+<td>
+&#x2002;
+18.53
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1935</td>
+<td>
+&#x2002;
+18.53
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1935</td>
+<td>
+&#x2002;
+18.93
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1935</td>
+<td>
+&#x2002;
+19.34
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1935</td>
+<td>
+&#x2002;
+19.74
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1935</td>
+<td>
+&#x2002;
+18.96
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1935</td>
+<td>
+&#x2002;
+18.31
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1935</td>
+<td>
+&#x2002;
+17.79
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1935</td>
+<td>
+&#x2002;
+15.84
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1935</td>
+<td>
+&#x2002;
+14.00
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1934</td>
+<td>
+&#x2002;
+12.21
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1934</td>
+<td>
+&#x2002;
+12.02
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1934</td>
+<td>
+&#x2002;
+11.92
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1934</td>
+<td>
+&#x2002;
+11.73
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1934</td>
+<td>
+&#x2002;
+11.80
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1934</td>
+<td>
+&#x2002;
+11.69
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1934</td>
+<td>
+&#x2002;
+11.59
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1934</td>
+<td>
+&#x2002;
+11.57
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1934</td>
+<td>
+&#x2002;
+11.47
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1934</td>
+<td>
+&#x2002;
+11.36
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1934</td>
+<td>
+&#x2002;
+11.26
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1934</td>
+<td>
+&#x2002;
+11.24
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1933</td>
+<td>
+&#x2002;
+11.13
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1933</td>
+<td>
+&#x2002;
+11.07
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1933</td>
+<td>
+&#x2002;
+11.01
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1933</td>
+<td>
+&#x2002;
+10.94
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1933</td>
+<td>
+&#x2002;
+10.88
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1933</td>
+<td>
+&#x2002;
+10.90
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1933</td>
+<td>
+&#x2002;
+11.18
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1933</td>
+<td>
+&#x2002;
+11.20
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1933</td>
+<td>
+&#x2002;
+11.13
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1933</td>
+<td>
+&#x2002;
+11.07
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1933</td>
+<td>
+&#x2002;
+10.91
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1933</td>
+<td>
+&#x2002;
+10.68
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1932</td>
+<td>
+&#x2002;
+10.45
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1932</td>
+<td>
+&#x2002;
+10.80
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1932</td>
+<td>
+&#x2002;
+11.13
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1932</td>
+<td>
+&#x2002;
+11.46
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1932</td>
+<td>
+&#x2002;
+11.79
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1932</td>
+<td>
+&#x2002;
+12.11
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1932</td>
+<td>
+&#x2002;
+12.52
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1932</td>
+<td>
+&#x2002;
+12.84
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1932</td>
+<td>
+&#x2002;
+13.05
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1932</td>
+<td>
+&#x2002;
+13.36
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1932</td>
+<td>
+&#x2002;
+13.66
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1932</td>
+<td>
+&#x2002;
+13.86
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1931</td>
+<td>
+&#x2002;
+13.95
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1931</td>
+<td>
+&#x2002;
+14.54
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1931</td>
+<td>
+&#x2002;
+15.02
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1931</td>
+<td>
+&#x2002;
+15.58
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1931</td>
+<td>
+&#x2002;
+16.14
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1931</td>
+<td>
+&#x2002;
+16.81
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1931</td>
+<td>
+&#x2002;
+17.47
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1931</td>
+<td>
+&#x2002;
+17.90
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1931</td>
+<td>
+&#x2002;
+18.31
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1931</td>
+<td>
+&#x2002;
+18.84
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1931</td>
+<td>
+&#x2002;
+19.36
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1931</td>
+<td>
+&#x2002;
+19.74
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1930</td>
+<td>
+&#x2002;
+20.12
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1930</td>
+<td>
+&#x2002;
+20.83
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1930</td>
+<td>
+&#x2002;
+21.80
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1930</td>
+<td>
+&#x2002;
+22.73
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1930</td>
+<td>
+&#x2002;
+23.94
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1930</td>
+<td>
+&#x2002;
+24.89
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1930</td>
+<td>
+&#x2002;
+25.64
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1930</td>
+<td>
+&#x2002;
+26.54
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1930</td>
+<td>
+&#x2002;
+27.44
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1930</td>
+<td>
+&#x2002;
+28.65
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1930</td>
+<td>
+&#x2002;
+29.53
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1930</td>
+<td>
+&#x2002;
+30.41
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1929</td>
+<td>
+&#x2002;
+31.26
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1929</td>
+<td>
+&#x2002;
+30.71
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1929</td>
+<td>
+&#x2002;
+30.35
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1929</td>
+<td>
+&#x2002;
+29.96
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1929</td>
+<td>
+&#x2002;
+29.59
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1929</td>
+<td>
+&#x2002;
+29.23
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1929</td>
+<td>
+&#x2002;
+29.20
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1929</td>
+<td>
+&#x2002;
+28.99
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1929</td>
+<td>
+&#x2002;
+28.79
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1929</td>
+<td>
+&#x2002;
+28.25
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1929</td>
+<td>
+&#x2002;
+27.69
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1929</td>
+<td>
+&#x2002;
+27.32
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1928</td>
+<td>
+&#x2002;
+26.95
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1928</td>
+<td>
+&#x2002;
+26.35
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1928</td>
+<td>
+&#x2002;
+25.92
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1928</td>
+<td>
+&#x2002;
+25.33
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1928</td>
+<td>
+&#x2002;
+25.19
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1928</td>
+<td>
+&#x2002;
+24.76
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1928</td>
+<td>
+&#x2002;
+24.31
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1928</td>
+<td>
+&#x2002;
+23.73
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1928</td>
+<td>
+&#x2002;
+23.44
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1928</td>
+<td>
+&#x2002;
+22.99
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1928</td>
+<td>
+&#x2002;
+22.56
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1928</td>
+<td>
+&#x2002;
+21.87
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1927</td>
+<td>
+&#x2002;
+21.43
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1927</td>
+<td>
+&#x2002;
+21.64
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1927</td>
+<td>
+&#x2002;
+21.73
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1927</td>
+<td>
+&#x2002;
+22.06
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1927</td>
+<td>
+&#x2002;
+22.39
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1927</td>
+<td>
+&#x2002;
+22.47
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1927</td>
+<td>
+&#x2002;
+22.30
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1927</td>
+<td>
+&#x2002;
+22.76
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1927</td>
+<td>
+&#x2002;
+23.11
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1927</td>
+<td>
+&#x2002;
+23.32
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1927</td>
+<td>
+&#x2002;
+23.38
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1927</td>
+<td>
+&#x2002;
+23.45
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1926</td>
+<td>
+&#x2002;
+23.40
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1926</td>
+<td>
+&#x2002;
+23.41
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1926</td>
+<td>
+&#x2002;
+23.57
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1926</td>
+<td>
+&#x2002;
+23.70
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1926</td>
+<td>
+&#x2002;
+23.86
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1926</td>
+<td>
+&#x2002;
+23.74
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1926</td>
+<td>
+&#x2002;
+23.49
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1926</td>
+<td>
+&#x2002;
+23.38
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1926</td>
+<td>
+&#x2002;
+23.26
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1926</td>
+<td>
+&#x2002;
+23.41
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1926</td>
+<td>
+&#x2002;
+23.28
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1926</td>
+<td>
+&#x2002;
+23.30
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1925</td>
+<td>
+&#x2002;
+23.32
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1925</td>
+<td>
+&#x2002;
+22.69
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1925</td>
+<td>
+&#x2002;
+22.58
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1925</td>
+<td>
+&#x2002;
+22.07
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1925</td>
+<td>
+&#x2002;
+21.57
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1925</td>
+<td>
+&#x2002;
+21.07
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1925</td>
+<td>
+&#x2002;
+20.80
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1925</td>
+<td>
+&#x2002;
+20.52
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1925</td>
+<td>
+&#x2002;
+20.13
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1925</td>
+<td>
+&#x2002;
+19.50
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1925</td>
+<td>
+&#x2002;
+19.09
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1925</td>
+<td>
+&#x2002;
+18.47
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1924</td>
+<td>
+&#x2002;
+17.95
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1924</td>
+<td>
+&#x2002;
+18.14
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1924</td>
+<td>
+&#x2002;
+18.22
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1924</td>
+<td>
+&#x2002;
+18.41
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1924</td>
+<td>
+&#x2002;
+18.60
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1924</td>
+<td>
+&#x2002;
+18.57
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1924</td>
+<td>
+&#x2002;
+18.76
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1924</td>
+<td>
+&#x2002;
+18.84
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1924</td>
+<td>
+&#x2002;
+18.92
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1924</td>
+<td>
+&#x2002;
+18.89
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1924</td>
+<td>
+&#x2002;
+18.87
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1924</td>
+<td>
+&#x2002;
+18.84
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1923</td>
+<td>
+&#x2002;
+18.92
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1923</td>
+<td>
+&#x2002;
+18.45
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1923</td>
+<td>
+&#x2002;
+17.99
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1923</td>
+<td>
+&#x2002;
+17.62
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1923</td>
+<td>
+&#x2002;
+17.25
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1923</td>
+<td>
+&#x2002;
+16.68
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1923</td>
+<td>
+&#x2002;
+16.40
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1923</td>
+<td>
+&#x2002;
+16.02
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1923</td>
+<td>
+&#x2002;
+15.55
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1923</td>
+<td>
+&#x2002;
+15.16
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1923</td>
+<td>
+&#x2002;
+14.68
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1923</td>
+<td>
+&#x2002;
+14.20
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1922</td>
+<td>
+&#x2002;
+13.63
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1922</td>
+<td>
+&#x2002;
+13.05
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1922</td>
+<td>
+&#x2002;
+12.46
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1922</td>
+<td>
+&#x2002;
+11.87
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1922</td>
+<td>
+&#x2002;
+11.20
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1922</td>
+<td>
+&#x2002;
+10.40
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1922</td>
+<td>
+&#x2002;
+9.80
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1922</td>
+<td>
+&#x2002;
+9.13
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1922</td>
+<td>
+&#x2002;
+8.46
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1922</td>
+<td>
+&#x2002;
+7.80
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1922</td>
+<td>
+&#x2002;
+7.05
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1922</td>
+<td>
+&#x2002;
+6.39
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1921</td>
+<td>
+&#x2002;
+5.60
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1921</td>
+<td>
+&#x2002;
+6.38
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1921</td>
+<td>
+&#x2002;
+7.16
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1921</td>
+<td>
+&#x2002;
+7.97
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1921</td>
+<td>
+&#x2002;
+8.68
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1921</td>
+<td>
+&#x2002;
+9.48
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1921</td>
+<td>
+&#x2002;
+10.34
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1921</td>
+<td>
+&#x2002;
+11.08
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1921</td>
+<td>
+&#x2002;
+11.62
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1921</td>
+<td>
+&#x2002;
+12.27
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1921</td>
+<td>
+&#x2002;
+12.98
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1921</td>
+<td>
+&#x2002;
+13.31
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1920</td>
+<td>
+&#x2002;
+13.77
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1920</td>
+<td>
+&#x2002;
+13.68
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1920</td>
+<td>
+&#x2002;
+13.79
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1920</td>
+<td>
+&#x2002;
+13.90
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1920</td>
+<td>
+&#x2002;
+13.87
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1920</td>
+<td>
+&#x2002;
+13.71
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1920</td>
+<td>
+&#x2002;
+13.82
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1920</td>
+<td>
+&#x2002;
+14.20
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1920</td>
+<td>
+&#x2002;
+14.59
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1920</td>
+<td>
+&#x2002;
+15.21
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1920</td>
+<td>
+&#x2002;
+15.56
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1920</td>
+<td>
+&#x2002;
+15.91
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1919</td>
+<td>
+&#x2002;
+16.43
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1919</td>
+<td>
+&#x2002;
+16.88
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1919</td>
+<td>
+&#x2002;
+17.34
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1919</td>
+<td>
+&#x2002;
+17.73
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1919</td>
+<td>
+&#x2002;
+17.92
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1919</td>
+<td>
+&#x2002;
+18.33
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1919</td>
+<td>
+&#x2002;
+18.97
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1919</td>
+<td>
+&#x2002;
+19.07
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1919</td>
+<td>
+&#x2002;
+19.40
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1919</td>
+<td>
+&#x2002;
+19.85
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1919</td>
+<td>
+&#x2002;
+20.20
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1919</td>
+<td>
+&#x2002;
+19.94
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1918</td>
+<td>
+&#x2002;
+20.04
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1918</td>
+<td>
+&#x2002;
+20.77
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1918</td>
+<td>
+&#x2002;
+21.67
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1918</td>
+<td>
+&#x2002;
+22.61
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1918</td>
+<td>
+&#x2002;
+23.57
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1918</td>
+<td>
+&#x2002;
+24.57
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1918</td>
+<td>
+&#x2002;
+25.78
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1918</td>
+<td>
+&#x2002;
+26.69
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1918</td>
+<td>
+&#x2002;
+27.82
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1918</td>
+<td>
+&#x2002;
+28.82
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1918</td>
+<td>
+&#x2002;
+29.18
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1918</td>
+<td>
+&#x2002;
+29.96
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1917</td>
+<td>
+&#x2002;
+31.20
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1917</td>
+<td>
+&#x2002;
+32.18
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1917</td>
+<td>
+&#x2002;
+32.70
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1917</td>
+<td>
+&#x2002;
+33.72
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1917</td>
+<td>
+&#x2002;
+35.01
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1917</td>
+<td>
+&#x2002;
+36.11
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1917</td>
+<td>
+&#x2002;
+36.09
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1917</td>
+<td>
+&#x2002;
+37.20
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1917</td>
+<td>
+&#x2002;
+38.35
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1917</td>
+<td>
+&#x2002;
+40.85
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1917</td>
+<td>
+&#x2002;
+41.41
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1917</td>
+<td>
+&#x2002;
+43.07
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1916</td>
+<td>
+&#x2002;
+44.05
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1916</td>
+<td>
+&#x2002;
+42.86
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1916</td>
+<td>
+&#x2002;
+42.02
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1916</td>
+<td>
+&#x2002;
+41.16
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1916</td>
+<td>
+&#x2002;
+40.23
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1916</td>
+<td>
+&#x2002;
+38.93
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1916</td>
+<td>
+&#x2002;
+37.26
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1916</td>
+<td>
+&#x2002;
+35.92
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1916</td>
+<td>
+&#x2002;
+34.56
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1916</td>
+<td>
+&#x2002;
+33.14
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1916</td>
+<td>
+&#x2002;
+31.74
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1916</td>
+<td>
+&#x2002;
+30.00
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1915</td>
+<td>
+&#x2002;
+28.53
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1915</td>
+<td>
+&#x2002;
+27.56
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1915</td>
+<td>
+&#x2002;
+26.85
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1915</td>
+<td>
+&#x2002;
+26.12
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1915</td>
+<td>
+&#x2002;
+25.13
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1915</td>
+<td>
+&#x2002;
+24.14
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1915</td>
+<td>
+&#x2002;
+23.15
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1915</td>
+<td>
+&#x2002;
+22.15
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1915</td>
+<td>
+&#x2002;
+21.37
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1915</td>
+<td>
+&#x2002;
+20.58
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1915</td>
+<td>
+&#x2002;
+19.37
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1915</td>
+<td>
+&#x2002;
+18.19
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1914</td>
+<td>
+&#x2002;
+17.19
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1914</td>
+<td>
+&#x2002;
+17.33
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1914</td>
+<td>
+&#x2002;
+17.80
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1914</td>
+<td>
+&#x2002;
+17.93
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1914</td>
+<td>
+&#x2002;
+18.23
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1914</td>
+<td>
+&#x2002;
+18.90
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1914</td>
+<td>
+&#x2002;
+19.40
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1914</td>
+<td>
+&#x2002;
+19.71
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1914</td>
+<td>
+&#x2002;
+20.22
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1914</td>
+<td>
+&#x2002;
+20.32
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1914</td>
+<td>
+&#x2002;
+20.63
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1914</td>
+<td>
+&#x2002;
+20.73
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1913</td>
+<td>
+&#x2002;
+21.04
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1913</td>
+<td>
+&#x2002;
+21.02
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1913</td>
+<td>
+&#x2002;
+21.43
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1913</td>
+<td>
+&#x2002;
+21.62
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1913</td>
+<td>
+&#x2002;
+22.04
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1913</td>
+<td>
+&#x2002;
+22.24
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1913</td>
+<td>
+&#x2002;
+22.66
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1913</td>
+<td>
+&#x2002;
+23.09
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1913</td>
+<td>
+&#x2002;
+23.06
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1913</td>
+<td>
+&#x2002;
+23.26
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1913</td>
+<td>
+&#x2002;
+23.46
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1913</td>
+<td>
+&#x2002;
+23.66
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1912</td>
+<td>
+&#x2002;
+24.10
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1912</td>
+<td>
+&#x2002;
+23.54
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1912</td>
+<td>
+&#x2002;
+23.23
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1912</td>
+<td>
+&#x2002;
+22.92
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1912</td>
+<td>
+&#x2002;
+22.84
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1912</td>
+<td>
+&#x2002;
+22.73
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1912</td>
+<td>
+&#x2002;
+22.41
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1912</td>
+<td>
+&#x2002;
+21.89
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1912</td>
+<td>
+&#x2002;
+21.58
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1912</td>
+<td>
+&#x2002;
+21.89
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1912</td>
+<td>
+&#x2002;
+22.01
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1912</td>
+<td>
+&#x2002;
+21.92
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1911</td>
+<td>
+&#x2002;
+21.80
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1911</td>
+<td>
+&#x2002;
+22.01
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1911</td>
+<td>
+&#x2002;
+22.19
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1911</td>
+<td>
+&#x2002;
+22.61
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1911</td>
+<td>
+&#x2002;
+23.29
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1911</td>
+<td>
+&#x2002;
+24.46
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1911</td>
+<td>
+&#x2002;
+25.19
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1911</td>
+<td>
+&#x2002;
+25.64
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1911</td>
+<td>
+&#x2002;
+26.08
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1911</td>
+<td>
+&#x2002;
+25.67
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1911</td>
+<td>
+&#x2002;
+26.40
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1911</td>
+<td>
+&#x2002;
+25.99
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1910</td>
+<td>
+&#x2002;
+26.41
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1910</td>
+<td>
+&#x2002;
+26.50
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1910</td>
+<td>
+&#x2002;
+26.06
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1910</td>
+<td>
+&#x2002;
+25.39
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1910</td>
+<td>
+&#x2002;
+25.22
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1910</td>
+<td>
+&#x2002;
+25.05
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1910</td>
+<td>
+&#x2002;
+25.13
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1910</td>
+<td>
+&#x2002;
+24.99
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1910</td>
+<td>
+&#x2002;
+24.60
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1910</td>
+<td>
+&#x2002;
+24.91
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1910</td>
+<td>
+&#x2002;
+25.47
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1910</td>
+<td>
+&#x2002;
+25.55
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1909</td>
+<td>
+&#x2002;
+25.41
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1909</td>
+<td>
+&#x2002;
+25.13
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1909</td>
+<td>
+&#x2002;
+24.88
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1909</td>
+<td>
+&#x2002;
+24.85
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1909</td>
+<td>
+&#x2002;
+24.58
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1909</td>
+<td>
+&#x2002;
+24.28
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1909</td>
+<td>
+&#x2002;
+23.75
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1909</td>
+<td>
+&#x2002;
+23.47
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1909</td>
+<td>
+&#x2002;
+23.16
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1909</td>
+<td>
+&#x2002;
+23.09
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1909</td>
+<td>
+&#x2002;
+22.53
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1909</td>
+<td>
+&#x2002;
+22.23
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1908</td>
+<td>
+&#x2002;
+21.43
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1908</td>
+<td>
+&#x2002;
+21.92
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1908</td>
+<td>
+&#x2002;
+22.39
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1908</td>
+<td>
+&#x2002;
+22.90
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1908</td>
+<td>
+&#x2002;
+23.16
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1908</td>
+<td>
+&#x2002;
+23.41
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1908</td>
+<td>
+&#x2002;
+23.91
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1908</td>
+<td>
+&#x2002;
+24.17
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1908</td>
+<td>
+&#x2002;
+24.42
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1908</td>
+<td>
+&#x2002;
+24.97
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1908</td>
+<td>
+&#x2002;
+25.23
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1908</td>
+<td>
+&#x2002;
+25.19
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1907</td>
+<td>
+&#x2002;
+25.19
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1907</td>
+<td>
+&#x2002;
+24.96
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1907</td>
+<td>
+&#x2002;
+24.25
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1907</td>
+<td>
+&#x2002;
+24.78
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1907</td>
+<td>
+&#x2002;
+25.08
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1907</td>
+<td>
+&#x2002;
+25.39
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1907</td>
+<td>
+&#x2002;
+25.69
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1907</td>
+<td>
+&#x2002;
+26.27
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1907</td>
+<td>
+&#x2002;
+27.15
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1907</td>
+<td>
+&#x2002;
+27.46
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1907</td>
+<td>
+&#x2002;
+27.46
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1907</td>
+<td>
+&#x2002;
+28.37
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1906</td>
+<td>
+&#x2002;
+28.39
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1906</td>
+<td>
+&#x2002;
+28.40
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1906</td>
+<td>
+&#x2002;
+28.43
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1906</td>
+<td>
+&#x2002;
+28.77
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1906</td>
+<td>
+&#x2002;
+28.78
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1906</td>
+<td>
+&#x2002;
+29.14
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1906</td>
+<td>
+&#x2002;
+27.89
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1906</td>
+<td>
+&#x2002;
+27.60
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1906</td>
+<td>
+&#x2002;
+27.60
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1906</td>
+<td>
+&#x2002;
+27.30
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1906</td>
+<td>
+&#x2002;
+27.01
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1906</td>
+<td>
+&#x2002;
+26.71
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1905</td>
+<td>
+&#x2002;
+26.42
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1905</td>
+<td>
+&#x2002;
+26.13
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1905</td>
+<td>
+&#x2002;
+25.81
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1905</td>
+<td>
+&#x2002;
+25.21
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1905</td>
+<td>
+&#x2002;
+24.34
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1905</td>
+<td>
+&#x2002;
+24.00
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1905</td>
+<td>
+&#x2002;
+23.39
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1905</td>
+<td>
+&#x2002;
+22.79
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1905</td>
+<td>
+&#x2002;
+21.94
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1905</td>
+<td>
+&#x2002;
+21.35
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1905</td>
+<td>
+&#x2002;
+20.50
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1905</td>
+<td>
+&#x2002;
+19.91
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1904</td>
+<td>
+&#x2002;
+19.32
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1904</td>
+<td>
+&#x2002;
+19.45
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1904</td>
+<td>
+&#x2002;
+20.03
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1904</td>
+<td>
+&#x2002;
+20.17
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1904</td>
+<td>
+&#x2002;
+20.55
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1904</td>
+<td>
+&#x2002;
+20.92
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1904</td>
+<td>
+&#x2002;
+21.05
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1904</td>
+<td>
+&#x2002;
+21.19
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1904</td>
+<td>
+&#x2002;
+20.84
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1904</td>
+<td>
+&#x2002;
+20.75
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1904</td>
+<td>
+&#x2002;
+20.63
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1904</td>
+<td>
+&#x2002;
+21.24
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1903</td>
+<td>
+&#x2002;
+21.88
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1903</td>
+<td>
+&#x2002;
+22.22
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1903</td>
+<td>
+&#x2002;
+22.32
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1903</td>
+<td>
+&#x2002;
+22.38
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1903</td>
+<td>
+&#x2002;
+23.00
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1903</td>
+<td>
+&#x2002;
+23.34
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1903</td>
+<td>
+&#x2002;
+23.68
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1903</td>
+<td>
+&#x2002;
+24.02
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1903</td>
+<td>
+&#x2002;
+23.81
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1903</td>
+<td>
+&#x2002;
+24.14
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1903</td>
+<td>
+&#x2002;
+23.65
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1903</td>
+<td>
+&#x2002;
+23.97
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1902</td>
+<td>
+&#x2002;
+24.58
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1902</td>
+<td>
+&#x2002;
+24.41
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1902</td>
+<td>
+&#x2002;
+23.22
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1902</td>
+<td>
+&#x2002;
+24.39
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1902</td>
+<td>
+&#x2002;
+24.22
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1902</td>
+<td>
+&#x2002;
+23.51
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1902</td>
+<td>
+&#x2002;
+23.07
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1902</td>
+<td>
+&#x2002;
+22.88
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1902</td>
+<td>
+&#x2002;
+22.71
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1902</td>
+<td>
+&#x2002;
+22.51
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1902</td>
+<td>
+&#x2002;
+22.05
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1902</td>
+<td>
+&#x2002;
+21.59
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1901</td>
+<td>
+&#x2002;
+20.90
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1901</td>
+<td>
+&#x2002;
+21.06
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1901</td>
+<td>
+&#x2002;
+21.27
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1901</td>
+<td>
+&#x2002;
+21.19
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1901</td>
+<td>
+&#x2002;
+21.37
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1901</td>
+<td>
+&#x2002;
+21.58
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1901</td>
+<td>
+&#x2002;
+21.76
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1901</td>
+<td>
+&#x2002;
+21.68
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1901</td>
+<td>
+&#x2002;
+21.61
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1901</td>
+<td>
+&#x2002;
+21.28
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1901</td>
+<td>
+&#x2002;
+21.21
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1901</td>
+<td>
+&#x2002;
+20.86
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1900</td>
+<td>
+&#x2002;
+21.06
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1900</td>
+<td>
+&#x2002;
+20.79
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1900</td>
+<td>
+&#x2002;
+20.79
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1900</td>
+<td>
+&#x2002;
+20.55
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1900</td>
+<td>
+&#x2002;
+20.79
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1900</td>
+<td>
+&#x2002;
+20.55
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1900</td>
+<td>
+&#x2002;
+20.79
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1900</td>
+<td>
+&#x2002;
+20.55
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1900</td>
+<td>
+&#x2002;
+20.06
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1900</td>
+<td>
+&#x2002;
+20.06
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1900</td>
+<td>
+&#x2002;
+20.06
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1900</td>
+<td>
+&#x2002;
+20.29
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1899</td>
+<td>
+&#x2002;
+20.29
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1899</td>
+<td>
+&#x2002;
+20.09
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1899</td>
+<td>
+&#x2002;
+19.85
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1899</td>
+<td>
+&#x2002;
+19.64
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1899</td>
+<td>
+&#x2002;
+19.90
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1899</td>
+<td>
+&#x2002;
+19.67
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1899</td>
+<td>
+&#x2002;
+19.41
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1899</td>
+<td>
+&#x2002;
+19.17
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1899</td>
+<td>
+&#x2002;
+18.66
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1899</td>
+<td>
+&#x2002;
+18.38
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1899</td>
+<td>
+&#x2002;
+17.86
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1899</td>
+<td>
+&#x2002;
+17.82
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1898</td>
+<td>
+&#x2002;
+17.29
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1898</td>
+<td>
+&#x2002;
+17.38
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1898</td>
+<td>
+&#x2002;
+17.21
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1898</td>
+<td>
+&#x2002;
+17.05
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1898</td>
+<td>
+&#x2002;
+16.88
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1898</td>
+<td>
+&#x2002;
+16.71
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1898</td>
+<td>
+&#x2002;
+16.30
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1898</td>
+<td>
+&#x2002;
+15.09
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1898</td>
+<td>
+&#x2002;
+15.97
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1898</td>
+<td>
+&#x2002;
+15.81
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1898</td>
+<td>
+&#x2002;
+15.65
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1898</td>
+<td>
+&#x2002;
+15.71
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1897</td>
+<td>
+&#x2002;
+15.54
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1897</td>
+<td>
+&#x2002;
+15.13
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1897</td>
+<td>
+&#x2002;
+14.71
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1897</td>
+<td>
+&#x2002;
+14.08
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1897</td>
+<td>
+&#x2002;
+14.06
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1897</td>
+<td>
+&#x2002;
+14.27
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1897</td>
+<td>
+&#x2002;
+13.83
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1897</td>
+<td>
+&#x2002;
+13.38
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1897</td>
+<td>
+&#x2002;
+12.76
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1897</td>
+<td>
+&#x2002;
+12.13
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1897</td>
+<td>
+&#x2002;
+11.70
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1897</td>
+<td>
+&#x2002;
+11.27
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1896</td>
+<td>
+&#x2002;
+10.53
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1896</td>
+<td>
+&#x2002;
+10.70
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1896</td>
+<td>
+&#x2002;
+11.19
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1896</td>
+<td>
+&#x2002;
+11.70
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1896</td>
+<td>
+&#x2002;
+11.87
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1896</td>
+<td>
+&#x2002;
+12.06
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1896</td>
+<td>
+&#x2002;
+12.23
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1896</td>
+<td>
+&#x2002;
+12.23
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1896</td>
+<td>
+&#x2002;
+12.22
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1896</td>
+<td>
+&#x2002;
+12.20
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1896</td>
+<td>
+&#x2002;
+12.37
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1896</td>
+<td>
+&#x2002;
+12.37
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1895</td>
+<td>
+&#x2002;
+12.35
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1895</td>
+<td>
+&#x2002;
+11.82
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1895</td>
+<td>
+&#x2002;
+11.46
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1895</td>
+<td>
+&#x2002;
+11.09
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1895</td>
+<td>
+&#x2002;
+10.73
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1895</td>
+<td>
+&#x2002;
+10.21
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1895</td>
+<td>
+&#x2002;
+9.72
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1895</td>
+<td>
+&#x2002;
+9.49
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1895</td>
+<td>
+&#x2002;
+9.26
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1895</td>
+<td>
+&#x2002;
+9.28
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1895</td>
+<td>
+&#x2002;
+8.90
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1895</td>
+<td>
+&#x2002;
+8.51
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1894</td>
+<td>
+&#x2002;
+8.13
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1894</td>
+<td>
+&#x2002;
+8.44
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1894</td>
+<td>
+&#x2002;
+8.86
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1894</td>
+<td>
+&#x2002;
+9.02
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1894</td>
+<td>
+&#x2002;
+9.55
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1894</td>
+<td>
+&#x2002;
+10.25
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1894</td>
+<td>
+&#x2002;
+10.67
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1894</td>
+<td>
+&#x2002;
+11.10
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1894</td>
+<td>
+&#x2002;
+11.52
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1894</td>
+<td>
+&#x2002;
+11.95
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1894</td>
+<td>
+&#x2002;
+12.02
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1894</td>
+<td>
+&#x2002;
+12.27
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1893</td>
+<td>
+&#x2002;
+12.33
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1893</td>
+<td>
+&#x2002;
+12.59
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1893</td>
+<td>
+&#x2002;
+12.68
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1893</td>
+<td>
+&#x2002;
+13.28
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1893</td>
+<td>
+&#x2002;
+14.26
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1893</td>
+<td>
+&#x2002;
+14.12
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1893</td>
+<td>
+&#x2002;
+14.18
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1893</td>
+<td>
+&#x2002;
+14.23
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1893</td>
+<td>
+&#x2002;
+14.44
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1893</td>
+<td>
+&#x2002;
+14.66
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1893</td>
+<td>
+&#x2002;
+14.70
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1893</td>
+<td>
+&#x2002;
+15.25
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1892</td>
+<td>
+&#x2002;
+16.24
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1892</td>
+<td>
+&#x2002;
+16.32
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1892</td>
+<td>
+&#x2002;
+16.63
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1892</td>
+<td>
+&#x2002;
+16.52
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1892</td>
+<td>
+&#x2002;
+16.40
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1892</td>
+<td>
+&#x2002;
+16.51
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1892</td>
+<td>
+&#x2002;
+16.84
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1892</td>
+<td>
+&#x2002;
+16.72
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1892</td>
+<td>
+&#x2002;
+16.60
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1892</td>
+<td>
+&#x2002;
+16.25
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1892</td>
+<td>
+&#x2002;
+15.72
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1892</td>
+<td>
+&#x2002;
+15.60
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1891</td>
+<td>
+&#x2002;
+15.10
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1891</td>
+<td>
+&#x2002;
+14.91
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1891</td>
+<td>
+&#x2002;
+14.56
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1891</td>
+<td>
+&#x2002;
+14.37
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1891</td>
+<td>
+&#x2002;
+14.00
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1891</td>
+<td>
+&#x2002;
+13.83
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1891</td>
+<td>
+&#x2002;
+13.49
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1891</td>
+<td>
+&#x2002;
+12.99
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1891</td>
+<td>
+&#x2002;
+12.66
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1891</td>
+<td>
+&#x2002;
+12.64
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1891</td>
+<td>
+&#x2002;
+12.61
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1891</td>
+<td>
+&#x2002;
+12.60
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1890</td>
+<td>
+&#x2002;
+12.26
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1890</td>
+<td>
+&#x2002;
+12.29
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1890</td>
+<td>
+&#x2002;
+12.04
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1890</td>
+<td>
+&#x2002;
+12.07
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1890</td>
+<td>
+&#x2002;
+12.26
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1890</td>
+<td>
+&#x2002;
+12.74
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1890</td>
+<td>
+&#x2002;
+12.78
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1890</td>
+<td>
+&#x2002;
+12.81
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1890</td>
+<td>
+&#x2002;
+13.02
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1890</td>
+<td>
+&#x2002;
+13.06
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1890</td>
+<td>
+&#x2002;
+13.09
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1890</td>
+<td>
+&#x2002;
+13.13
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1889</td>
+<td>
+&#x2002;
+12.84
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1889</td>
+<td>
+&#x2002;
+12.85
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1889</td>
+<td>
+&#x2002;
+12.70
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1889</td>
+<td>
+&#x2002;
+12.56
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1889</td>
+<td>
+&#x2002;
+12.58
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1889</td>
+<td>
+&#x2002;
+12.43
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1889</td>
+<td>
+&#x2002;
+12.29
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1889</td>
+<td>
+&#x2002;
+12.14
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1889</td>
+<td>
+&#x2002;
+11.70
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1889</td>
+<td>
+&#x2002;
+11.56
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1889</td>
+<td>
+&#x2002;
+11.27
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1889</td>
+<td>
+&#x2002;
+11.00
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1888</td>
+<td>
+&#x2002;
+10.49
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1888</td>
+<td>
+&#x2002;
+10.82
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1888</td>
+<td>
+&#x2002;
+11.30
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1888</td>
+<td>
+&#x2002;
+11.76
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1888</td>
+<td>
+&#x2002;
+12.11
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1888</td>
+<td>
+&#x2002;
+12.45
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1888</td>
+<td>
+&#x2002;
+12.96
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1888</td>
+<td>
+&#x2002;
+13.14
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1888</td>
+<td>
+&#x2002;
+13.34
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1888</td>
+<td>
+&#x2002;
+13.51
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1888</td>
+<td>
+&#x2002;
+13.85
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1888</td>
+<td>
+&#x2002;
+14.03
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1887</td>
+<td>
+&#x2002;
+14.52
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1887</td>
+<td>
+&#x2002;
+14.76
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1887</td>
+<td>
+&#x2002;
+14.84
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1887</td>
+<td>
+&#x2002;
+14.90
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1887</td>
+<td>
+&#x2002;
+14.63
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1887</td>
+<td>
+&#x2002;
+14.69
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1887</td>
+<td>
+&#x2002;
+14.42
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1887</td>
+<td>
+&#x2002;
+14.14
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1887</td>
+<td>
+&#x2002;
+14.04
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1887</td>
+<td>
+&#x2002;
+13.93
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1887</td>
+<td>
+&#x2002;
+13.83
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1887</td>
+<td>
+&#x2002;
+13.90
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1886</td>
+<td>
+&#x2002;
+14.13
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1886</td>
+<td>
+&#x2002;
+14.08
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1886</td>
+<td>
+&#x2002;
+13.86
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1886</td>
+<td>
+&#x2002;
+13.64
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1886</td>
+<td>
+&#x2002;
+13.43
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1886</td>
+<td>
+&#x2002;
+13.38
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1886</td>
+<td>
+&#x2002;
+13.32
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1886</td>
+<td>
+&#x2002;
+12.95
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1886</td>
+<td>
+&#x2002;
+12.42
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1886</td>
+<td>
+&#x2002;
+12.05
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1886</td>
+<td>
+&#x2002;
+11.70
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1886</td>
+<td>
+&#x2002;
+11.49
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1885</td>
+<td>
+&#x2002;
+11.02
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1885</td>
+<td>
+&#x2002;
+11.42
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1885</td>
+<td>
+&#x2002;
+11.70
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1885</td>
+<td>
+&#x2002;
+11.84
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1885</td>
+<td>
+&#x2002;
+11.84
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1885</td>
+<td>
+&#x2002;
+11.98
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1885</td>
+<td>
+&#x2002;
+12.26
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1885</td>
+<td>
+&#x2002;
+12.11
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1885</td>
+<td>
+&#x2002;
+11.97
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1885</td>
+<td>
+&#x2002;
+12.25
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1885</td>
+<td>
+&#x2002;
+12.10
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1885</td>
+<td>
+&#x2002;
+12.37
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1884</td>
+<td>
+&#x2002;
+12.50
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1884</td>
+<td>
+&#x2002;
+12.67
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1884</td>
+<td>
+&#x2002;
+12.68
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1884</td>
+<td>
+&#x2002;
+12.82
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1884</td>
+<td>
+&#x2002;
+12.98
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1884</td>
+<td>
+&#x2002;
+13.26
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1884</td>
+<td>
+&#x2002;
+13.40
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1884</td>
+<td>
+&#x2002;
+13.68
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1884</td>
+<td>
+&#x2002;
+13.67
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1884</td>
+<td>
+&#x2002;
+13.66
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1884</td>
+<td>
+&#x2002;
+13.93
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1884</td>
+<td>
+&#x2002;
+14.20
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1883</td>
+<td>
+&#x2002;
+14.47
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1883</td>
+<td>
+&#x2002;
+14.72
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1883</td>
+<td>
+&#x2002;
+14.65
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1883</td>
+<td>
+&#x2002;
+14.74
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1883</td>
+<td>
+&#x2002;
+14.69
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1883</td>
+<td>
+&#x2002;
+14.78
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1883</td>
+<td>
+&#x2002;
+14.57
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1883</td>
+<td>
+&#x2002;
+14.23
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1883</td>
+<td>
+&#x2002;
+14.17
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1883</td>
+<td>
+&#x2002;
+14.12
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1883</td>
+<td>
+&#x2002;
+14.07
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1883</td>
+<td>
+&#x2002;
+14.29
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1882</td>
+<td>
+&#x2002;
+14.37
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1882</td>
+<td>
+&#x2002;
+14.26
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1882</td>
+<td>
+&#x2002;
+14.16
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1882</td>
+<td>
+&#x2002;
+14.05
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1882</td>
+<td>
+&#x2002;
+13.70
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1882</td>
+<td>
+&#x2002;
+13.85
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1882</td>
+<td>
+&#x2002;
+13.76
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1882</td>
+<td>
+&#x2002;
+13.90
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1882</td>
+<td>
+&#x2002;
+14.06
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1882</td>
+<td>
+&#x2002;
+14.21
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1882</td>
+<td>
+&#x2002;
+14.24
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1882</td>
+<td>
+&#x2002;
+14.41
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1881</td>
+<td>
+&#x2002;
+14.43
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1881</td>
+<td>
+&#x2002;
+14.57
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1881</td>
+<td>
+&#x2002;
+14.56
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1881</td>
+<td>
+&#x2002;
+14.84
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1881</td>
+<td>
+&#x2002;
+15.56
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1881</td>
+<td>
+&#x2002;
+16.01
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1881</td>
+<td>
+&#x2002;
+16.33
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1881</td>
+<td>
+&#x2002;
+16.48
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1881</td>
+<td>
+&#x2002;
+16.45
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1881</td>
+<td>
+&#x2002;
+16.77
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1881</td>
+<td>
+&#x2002;
+16.92
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1881</td>
+<td>
+&#x2002;
+17.22
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1880</td>
+<td>
+&#x2002;
+17.21
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1880</td>
+<td>
+&#x2002;
+17.05
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1880</td>
+<td>
+&#x2002;
+16.90
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1880</td>
+<td>
+&#x2002;
+16.57
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1880</td>
+<td>
+&#x2002;
+16.40
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1880</td>
+<td>
+&#x2002;
+16.07
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1880</td>
+<td>
+&#x2002;
+15.74
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1880</td>
+<td>
+&#x2002;
+15.10
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1880</td>
+<td>
+&#x2002;
+14.35
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1880</td>
+<td>
+&#x2002;
+13.49
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1880</td>
+<td>
+&#x2002;
+13.31
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1880</td>
+<td>
+&#x2002;
+13.01
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1879</td>
+<td>
+&#x2002;
+13.08
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1879</td>
+<td>
+&#x2002;
+13.27
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1879</td>
+<td>
+&#x2002;
+13.76
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1879</td>
+<td>
+&#x2002;
+14.29
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1879</td>
+<td>
+&#x2002;
+14.56
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1879</td>
+<td>
+&#x2002;
+14.32
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1879</td>
+<td>
+&#x2002;
+14.24
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1879</td>
+<td>
+&#x2002;
+13.85
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1879</td>
+<td>
+&#x2002;
+13.61
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1879</td>
+<td>
+&#x2002;
+13.21
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1879</td>
+<td>
+&#x2002;
+12.84
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1879</td>
+<td>
+&#x2002;
+12.74
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1878</td>
+<td>
+&#x2002;
+12.66
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1878</td>
+<td>
+&#x2002;
+12.34
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1878</td>
+<td>
+&#x2002;
+12.16
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1878</td>
+<td>
+&#x2002;
+12.00
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1878</td>
+<td>
+&#x2002;
+11.97
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1878</td>
+<td>
+&#x2002;
+12.06
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1878</td>
+<td>
+&#x2002;
+12.17
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1878</td>
+<td>
+&#x2002;
+11.87
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1878</td>
+<td>
+&#x2002;
+11.44
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1878</td>
+<td>
+&#x2002;
+11.30
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1878</td>
+<td>
+&#x2002;
+11.04
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1878</td>
+<td>
+&#x2002;
+10.88
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1877</td>
+<td>
+&#x2002;
+10.53
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1877</td>
+<td>
+&#x2002;
+10.48
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1877</td>
+<td>
+&#x2002;
+10.21
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1877</td>
+<td>
+&#x2002;
+10.16
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1877</td>
+<td>
+&#x2002;
+9.99
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1877</td>
+<td>
+&#x2002;
+9.57
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1877</td>
+<td>
+&#x2002;
+9.60
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1877</td>
+<td>
+&#x2002;
+9.03
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1877</td>
+<td>
+&#x2002;
+9.14
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1877</td>
+<td>
+&#x2002;
+9.35
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1877</td>
+<td>
+&#x2002;
+8.88
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1877</td>
+<td>
+&#x2002;
+8.60
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1876</td>
+<td>
+&#x2002;
+8.70
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1876</td>
+<td>
+&#x2002;
+9.07
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1876</td>
+<td>
+&#x2002;
+9.36
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1876</td>
+<td>
+&#x2002;
+9.75
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1876</td>
+<td>
+&#x2002;
+10.06
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1876</td>
+<td>
+&#x2002;
+10.37
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1876</td>
+<td>
+&#x2002;
+10.59
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1876</td>
+<td>
+&#x2002;
+10.52
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1876</td>
+<td>
+&#x2002;
+10.35
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1876</td>
+<td>
+&#x2002;
+10.46
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1876</td>
+<td>
+&#x2002;
+10.67
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1876</td>
+<td>
+&#x2002;
+10.87
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1875</td>
+<td>
+&#x2002;
+10.99
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1875</td>
+<td>
+&#x2002;
+11.14
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1875</td>
+<td>
+&#x2002;
+11.30
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1875</td>
+<td>
+&#x2002;
+11.55
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1875</td>
+<td>
+&#x2002;
+11.70
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1875</td>
+<td>
+&#x2002;
+12.05
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1875</td>
+<td>
+&#x2002;
+12.30
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1875</td>
+<td>
+&#x2002;
+12.34
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1875</td>
+<td>
+&#x2002;
+12.27
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1875</td>
+<td>
+&#x2002;
+12.62
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1875</td>
+<td>
+&#x2002;
+12.86
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1875</td>
+<td>
+&#x2002;
+13.11
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1874</td>
+<td>
+&#x2002;
+13.35
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1874</td>
+<td>
+&#x2002;
+13.35
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1874</td>
+<td>
+&#x2002;
+13.23
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1874</td>
+<td>
+&#x2002;
+13.02
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1874</td>
+<td>
+&#x2002;
+13.02
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1874</td>
+<td>
+&#x2002;
+12.92
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1874</td>
+<td>
+&#x2002;
+13.02
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1874</td>
+<td>
+&#x2002;
+12.72
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1874</td>
+<td>
+&#x2002;
+12.61
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1874</td>
+<td>
+&#x2002;
+12.42
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1874</td>
+<td>
+&#x2002;
+12.42
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1874</td>
+<td>
+&#x2002;
+12.42
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1873</td>
+<td>
+&#x2002;
+12.61
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1873</td>
+<td>
+&#x2002;
+12.85
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1873</td>
+<td>
+&#x2002;
+12.38
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1873</td>
+<td>
+&#x2002;
+12.03
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1873</td>
+<td>
+&#x2002;
+11.96
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1873</td>
+<td>
+&#x2002;
+11.90
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1873</td>
+<td>
+&#x2002;
+11.83
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1873</td>
+<td>
+&#x2002;
+11.42
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1873</td>
+<td>
+&#x2002;
+11.11
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1873</td>
+<td>
+&#x2002;
+11.04
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1873</td>
+<td>
+&#x2002;
+10.98
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1873</td>
+<td>
+&#x2002;
+11.16
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1872</td>
+<td>
+&#x2002;
+11.10
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1872</td>
+<td>
+&#x2002;
+10.87
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1872</td>
+<td>
+&#x2002;
+11.13
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1872</td>
+<td>
+&#x2002;
+10.83
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1872</td>
+<td>
+&#x2002;
+10.84
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1872</td>
+<td>
+&#x2002;
+10.86
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1872</td>
+<td>
+&#x2002;
+10.64
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1872</td>
+<td>
+&#x2002;
+10.49
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1872</td>
+<td>
+&#x2002;
+10.43
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1872</td>
+<td>
+&#x2002;
+10.60
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 29, 1872</td>
+<td>
+&#x2002;
+10.69
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1872</td>
+<td>
+&#x2002;
+10.63
+</td>
+</tr>
+
+<tr class="even">
+<td>Dec 31, 1871</td>
+<td>
+&#x2002;
+10.56
+</td>
+</tr>
+
+<tr class="odd">
+<td>Nov 30, 1871</td>
+<td>
+&#x2002;
+10.80
+</td>
+</tr>
+
+<tr class="even">
+<td>Oct 31, 1871</td>
+<td>
+&#x2002;
+10.80
+</td>
+</tr>
+
+<tr class="odd">
+<td>Sep 30, 1871</td>
+<td>
+&#x2002;
+10.97
+</td>
+</tr>
+
+<tr class="even">
+<td>Aug 31, 1871</td>
+<td>
+&#x2002;
+11.23
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jul 31, 1871</td>
+<td>
+&#x2002;
+11.06
+</td>
+</tr>
+
+<tr class="even">
+<td>Jun 30, 1871</td>
+<td>
+&#x2002;
+11.06
+</td>
+</tr>
+
+<tr class="odd">
+<td>May 31, 1871</td>
+<td>
+&#x2002;
+10.89
+</td>
+</tr>
+
+<tr class="even">
+<td>Apr 30, 1871</td>
+<td>
+&#x2002;
+10.64
+</td>
+</tr>
+
+<tr class="odd">
+<td>Mar 31, 1871</td>
+<td>
+&#x2002;
+10.25
+</td>
+</tr>
+
+<tr class="even">
+<td>Feb 28, 1871</td>
+<td>
+&#x2002;
+10.40
+</td>
+</tr>
+
+<tr class="odd">
+<td>Jan 31, 1871</td>
+<td>
+&#x2002;
+10.72
+</td>
+</tr>
+
+</table>
+</div>
+<div class="rcol">
+
+<div id="description">
+<p>S&P 500 Earnings Per Share.  12-month real earnings per share &mdash; inflation adjusted, 
+<a href="https://www.census.gov/topics/income-poverty/income/guidance/current-vs-constant-dollars.html">constant</a> June, 2026 dollars.
+<p>
+
+<ul>
+Sources:
+<li>
+<a href="https://www.spglobal.com/spdji/en/indices/equity/sp-500/">
+Standard &amp; Poor&rsquo;s
+</a>
+ for current S&amp;P 500 Earnings.
+
+<li><a href="http://www.econ.yale.edu/~shiller/data.htm">Robert Shiller</a> and 
+his book <a target="_blank" rel="noopener" href="https://www.amazon.com/gp/product/0691173125/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=0691173125&linkCode=as2&tag=multpl-20&linkId=e44dfe35cc880f1df5c6b120af433d1e">Irrational Exuberance</a><img src="//ir-na.amazon-adsystem.com/e/ir?t=multpl-20&l=am2&o=1&a=0691173125" width="1" height="1" border="0" alt="" style="display: inline; border:none !important; margin:0px !important;" /> for historic S&amp;P 500 Earnings.
+
+</ul>
+</div>
+
+<div id="table-ads">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2952384934569318"
+crossorigin="anonymous"></script>
+<!-- table3by2 -->
+<ins class="adsbygoogle"
+style="display:inline-block;width:300px;height:250px"
+data-ad-client="ca-pub-2952384934569318"
+data-ad-slot="9623357903"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+<ul class="see-also">
+<h3>See also</h3>
+
+
+<li><a href="/s-p-500-earnings-growth">S&P 500 Earnings Growth Rate</a>
+
+
+<li><a href="/s-p-500-pe-ratio">S&P 500 PE Ratio</a>
+
+
+<li><a href="/shiller-pe">Shiller PE Ratio</a>
+
+
+<li><a href="/s-p-500-real-earnings-growth">S&P 500 Real Earnings Growth</a>
+
+
+<li><a href="/s-p-500-earnings-yield">S&P 500 Earnings Yield</a>
+
+</ul>
+
+</div>
+</div> 
+<div class=clear></div>
+</div> 
+</div> 
+
+<div id="footer">
+Information is provided &lsquo;as is&rsquo; and solely for informational
+purposes, not for trading purposes or advice, and may be delayed.
+<br><br>
+<div id="footer-nav">
+<ul>
+<li>Copyright &copy; 2026</li>
+<li><a href="mailto:contact@multpl.com">contact@multpl.com</a></li>
+<li>
+<div class="donate-space">&nbsp;</div>
+<form class="donate" action="https://www.paypal.com/cgi-bin/webscr"
+method="post">
+<input type="hidden" name="cmd" value="_s-xclick">
+<input type="hidden" name="hosted_button_id" value="VAE8F8PQHDGGE">
+<input class="donate" type="image"
+src="/static/btn_donate_LG.png" border="0" name="submit">
+</form>
+</li>
+</ul>
+</div>
+</div>
+<div class="clear"></div>
+
+<div id="ads">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2952384934569318"
+crossorigin="anonymous"></script>
+<!-- footer responsive -->
+<ins class="adsbygoogle"
+style="display:block"
+data-ad-client="ca-pub-2952384934569318"
+data-ad-slot="8504389712"
+data-ad-format="auto"
+data-full-width-responsive="true"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+</div>
+</div>
+</div> 
+<script>
+"use strict";
+window.onerror=function(a,b,c){(new Image).src=["/jse?v=1&m=",encodeURIComponent(a),"&f=",encodeURIComponent(b),"&n=",encodeURIComponent(c)].join("");return!1};
+
+</script>
+
+
+</html>
