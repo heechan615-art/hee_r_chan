@@ -56,12 +56,18 @@ def _multpl_html(path):
             with open(fn + ".tmp", "w") as f:
                 f.write(r.text)
             os.replace(fn + ".tmp", fn)
+            with open(fn + ".asof", "w") as f:
+                f.write(dt.date.today().isoformat())
             MULTPL_FALLBACK.pop(path, None)
             return r.text
     except Exception:
         pass
     if os.path.exists(fn):
-        MULTPL_FALLBACK[path] = {"src": "saved", "asof": dt.date.fromtimestamp(os.path.getmtime(fn)).isoformat()}
+        try:   # 보관본 기준일(배포하면 파일 날짜가 바뀌므로 따로 적어 둔 날짜 우선)
+            asof = open(fn + ".asof").read().strip()
+        except OSError:
+            asof = dt.date.fromtimestamp(os.path.getmtime(fn)).isoformat()
+        MULTPL_FALLBACK[path] = {"src": "saved", "asof": asof}
         return open(fn).read()
     import requests as _rq
     a = _rq.get("https://archive.org/wayback/available", params={"url": "www.multpl.com/" + path}, timeout=20).json()
@@ -77,6 +83,8 @@ def _multpl_html(path):
         f.write(r.text)
     t = time.mktime(dt.datetime.strptime(ts[:8], "%Y%m%d").timetuple())
     os.utime(fn, (t, t))     # 파일 날짜 = 아카이브 날짜(보관본 기준일 표시용)
+    with open(fn + ".asof", "w") as f:
+        f.write(dt.datetime.strptime(ts[:8], "%Y%m%d").date().isoformat())
     MULTPL_FALLBACK[path] = {"src": "archive", "asof": dt.datetime.strptime(ts[:8], "%Y%m%d").date().isoformat()}
     return r.text
 
