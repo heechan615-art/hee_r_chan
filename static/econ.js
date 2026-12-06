@@ -706,7 +706,7 @@
         options: {responsive: true, maintainAspectRatio: false, interaction: {mode: "index", intersect: false}, plugins: {legend: {labels: {boxWidth: 12}}},
           scales: Object.assign({y: {ticks: {callback: v => +(+v).toFixed(2) + "%"}, grid: {color: "#eef0f3"}}, x: {grid: {display: false}, ticks: {maxTicksLimit: 8}}},
             y2 ? {y2: {position: "right", grid: {display: false}, ticks: {callback: v => +(+v).toFixed(2) + "%"}}} : {})}})); };
-    mk("sp-c1", [ser("BAMLH0A0HYM2"), ser("BAMLC0A0CM"), ref(3.5, "하이일드 경계선 3.5%"), ref(1.0, "투자등급 경계선 1.0%")]);
+    mk("sp-c1", [ser("BAMLH0A0HYM2"), ser("BAMLC0A0CM"), ref(3.5, "하이일드 경계선 3.5%"), ref(4.0, "하이일드 4.0% (영란은행)"), ref(1.0, "투자등급 경계선 1.0% (영란은행)")]);
     mk("sp-c2", [ser("BAMLH0A2HYB"), ser("BAMLH0A1HYBB"), ser("BAMLC0A4CBBB")]);
     mk("sp-c3", [ser("BAMLH0A3HYC")]);
     mk("sp-c4", [ds("CCC−BB", "#7c3aed", gap("BAMLH0A3HYC", "BAMLH0A1HYBB")), ds("BB−BBB (오른쪽 축)", "#2b8a3e", gap("BAMLH0A1HYBB", "BAMLC0A4CBBB"), {yAxisID: "y2"})], true);

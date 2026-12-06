@@ -825,6 +825,38 @@ def _val_ai_spend(cost=None):
     return cur
 
 
+# ---------- 메뉴 숨기기·보이기(관리자) — Supabase val_ai 'ui:tabs'에 보관(재배포에도 유지), 못 쓰면 파일 ----------
+_UI_TABS_KEY = "ui:tabs"
+_UI_TABS_CACHE = {"t": 0, "v": None}
+
+
+def _ui_tabs_get():
+    import time as _t
+    if _UI_TABS_CACHE["v"] is not None and _t.time() - _UI_TABS_CACHE["t"] < 60:
+        return _UI_TABS_CACHE["v"]
+    sb = _val_ai_sb("GET", _UI_TABS_KEY)
+    v = (sb["data"] if sb is not None else _val_ai_file()["items"].get(_UI_TABS_KEY)) or {"hidden": []}
+    _UI_TABS_CACHE.update(t=_t.time(), v=v)
+    return v
+
+
+@app.route("/api/ui/tabs", methods=["GET", "POST"])
+def api_ui_tabs():
+    """GET: 숨긴 메뉴 목록(누구나). POST {"hidden": [...]}: 관리자만 저장."""
+    if request.method == "GET":
+        return jsonify(_ui_tabs_get())
+    if not _val_ai_admin():
+        return jsonify({"error": "관리자만 바꿀 수 있어요."}), 403
+    import re as _re
+    import time as _t
+    hid = [str(x)[:40] for x in ((request.get_json(silent=True) or {}).get("hidden") or []) if _re.match(r"^[a-z:_-]{1,40}$", str(x))]
+    v = {"hidden": sorted(set(hid)), "at": datetime.now(KST).strftime("%Y-%m-%d %H:%M")}
+    _val_ai_file(_UI_TABS_KEY, v)
+    _val_ai_sb("POST", _UI_TABS_KEY, v)
+    _UI_TABS_CACHE.update(t=_t.time(), v=v)
+    return jsonify(v)
+
+
 def _val_ai_admin():
     """AI 해석 생성(비용 발생)은 관리자만. 로그인 미설정 로컬은 관리자 취급."""
     return (not auth.auth_enabled()) or _require_admin()

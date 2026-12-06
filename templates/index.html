@@ -856,6 +856,49 @@
     border:0;border-radius:10px;color:#c4d0e2;padding:11px 13px;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap;transition:.15s}
   .sidebar .tab-btn:hover{background:rgba(255,255,255,.07);color:#fff}
   .sidebar .tab-btn.active{background:linear-gradient(135deg,#B0883A,#8f6d2b);color:#fff;box-shadow:0 4px 12px rgba(176,136,58,.4)}
+  /* 메뉴 묶음(2026-12-05) */
+  .sidebar .tab-grp{display:flex;flex-direction:column;gap:3px}
+  .sidebar .grp-btn{display:flex;align-items:center;gap:9px;width:100%;text-align:left;background:transparent;border:0;border-radius:10px;
+    color:#c4d0e2;padding:11px 13px;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap;transition:.15s}   /* 그림자는 다른 메뉴 버튼과 같게(공통 button 스타일) */
+  .sidebar .grp-btn:hover{background:rgba(255,255,255,.07);color:#fff}
+  .sidebar .grp-btn.active{color:#e2c584}
+  .grp-ar{font-style:normal;margin-left:auto;font-size:11px;opacity:.7;transition:transform .15s}
+  .tab-grp.open .grp-ar{transform:rotate(180deg)}
+  .sidebar .grp-items{display:none;flex-direction:column;gap:2px;margin:0 0 4px 12px;padding-left:8px;border-left:1px solid rgba(255,255,255,.12)}
+  .sidebar .tab-grp.open .grp-items{display:flex}
+  .sidebar .grp-items .tab-btn{padding:9px 12px;font-size:13.5px}
+  .sidebar .ui-off{opacity:.42}
+  .sidebar .ui-off::after{content:"숨김";margin-left:auto;font-size:10px;font-weight:700;background:rgba(255,255,255,.14);border-radius:5px;padding:1px 5px}
+  .sidebar .tab-grp.ui-off{opacity:1}
+  .sidebar .tab-grp.ui-off::after{content:none}
+  .sidebar .tab-grp.ui-off>.grp-btn{opacity:.42}
+  .sidebar .tab-grp.ui-off>.grp-btn::after{content:"숨김";margin-left:6px;font-size:10px;font-weight:700;background:rgba(255,255,255,.14);border-radius:5px;padding:1px 5px}
+  .grp-subnav{display:none}
+  html.is-mobile .sidebar .grp-items{display:none!important}
+  html.is-mobile .sidebar .tab-grp{flex:none;flex-direction:row}
+  html.is-mobile .sidebar .grp-btn{flex:none;padding:8px 14px;font-size:13px;border-radius:20px;background:rgba(255,255,255,.06)}
+  html.is-mobile .sidebar .grp-btn.active{background:linear-gradient(135deg,#B0883A,#8f6d2b);color:#fff}
+  html.is-mobile .grp-ar{display:none}
+  html.is-mobile .grp-subnav:not(:empty){display:flex;gap:6px;overflow-x:auto;align-items:center;margin:0 -15px 12px;padding:2px 15px 4px;-webkit-overflow-scrolling:touch}
+  .grp-subnav::-webkit-scrollbar{height:0}
+  .grp-subnav b{flex:none;font-size:12px;color:var(--muted);margin-right:2px}
+  .grp-subnav button{flex:none;background:var(--card,#fff);border:1px solid var(--line,#e5e7eb);color:var(--text,#111);border-radius:20px;padding:6px 12px;font-size:12.5px;font-weight:600;cursor:pointer}
+  .grp-subnav button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .brf-mkts{display:flex;gap:6px;margin-bottom:12px}
+  .brf-mkts button{background:var(--card,#fff);border:1px solid var(--line,#e5e7eb);color:var(--muted);border-radius:10px;padding:8px 16px;font-size:14px;font-weight:700;cursor:pointer}
+  .brf-mkts button.on{background:var(--ink,#0e1c36);border-color:var(--ink,#0e1c36);color:#fff}
+  .adm-card{padding:8px 18px}
+  .adm-row{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--line,#eee);cursor:pointer;font-size:14px;font-weight:600}
+  .adm-row.adm-in{padding-left:22px;font-weight:500;font-size:13.5px}
+  .adm-row small{color:var(--muted);font-weight:500}
+  .adm-row span{flex:1;min-width:0}
+  .adm-row input{display:none}
+  .adm-sw{flex:none;width:40px;height:22px;border-radius:11px;background:#cfd5de;position:relative;transition:.15s}
+  .adm-sw::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:.15s;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+  .adm-row input:checked+.adm-sw{background:var(--accent)}
+  .adm-row input:checked+.adm-sw::after{left:21px}
+  .adm-row em{flex:none;width:30px;font-style:normal;font-size:12px;color:var(--muted)}
+  .adm-msg{font-size:12.5px;color:var(--muted);padding:10px 0 4px;min-height:18px}
   .sidebar .authbar{margin-top:auto;flex-direction:column;align-items:stretch;gap:9px;
     color:#9fb0c9;font-size:12.5px;padding-top:15px;border-top:1px solid rgba(255,255,255,.09)}
   .sidebar .authbar a{color:#e2c584}
@@ -1061,19 +1104,30 @@ html.chart-fs-on,html.chart-fs-on body{overflow:hidden}
       <button type="button" class="tab-arrow tab-arrow-l" data-step="-1" aria-label="이전 탭">«</button>
       <button class="tab-btn active" data-tab="value">📊 기업 밸류에이션</button>
       <button class="tab-btn" data-tab="iv">🧮 기업 내재가치 분석</button>
-      <button class="tab-btn" data-tab="snp">📈 S&amp;P500 밸류에이션</button>
-      <button class="tab-btn" data-tab="findiag">🧾 기업 재무제표 분석</button>
-      <button class="tab-btn" data-tab="deep">🔬 기업 심층 분석</button>
-      <button class="tab-btn" data-tab="chart">🕯️ 차트 분석</button>
-      <button class="tab-btn" data-tab="cards">🗂️ 실적 카드</button>
-      <button class="tab-btn" data-tab="related">🧭 관련주 찾기</button>
-      <button class="tab-btn" data-tab="dividend">💰 배당주 분석</button>
-      <button class="tab-btn" data-tab="briefing" data-mkt="KR">🇰🇷 한국 브리핑</button>
-      <button class="tab-btn" data-tab="briefing" data-mkt="US">🇺🇸 미국 브리핑</button>
+      <!-- 2026-12-05 메뉴 묶음: 기업 가치평가 · 기업 기술적 분석(누르면 펼침) · 한국&미국 브리핑(화면 위에서 미국/한국 고름) -->
+      <div class="tab-grp" data-grp="val">
+        <button type="button" class="grp-btn" data-grp="val">🏛️ 기업 가치평가<i class="grp-ar">▾</i></button>
+        <div class="grp-items">
+          <button class="tab-btn" data-tab="snp">📈 S&amp;P500 밸류에이션</button>
+          <button class="tab-btn" data-tab="findiag">🧾 기업 재무제표 분석</button>
+          <button class="tab-btn" data-tab="deep">🔬 기업 심층 분석</button>
+          <button class="tab-btn" data-tab="cards">🗂️ 실적 카드</button>
+        </div>
+      </div>
+      <div class="tab-grp" data-grp="tech">
+        <button type="button" class="grp-btn" data-grp="tech">📉 기업 기술적 분석<i class="grp-ar">▾</i></button>
+        <div class="grp-items">
+          <button class="tab-btn" data-tab="chart">🕯️ 차트 분석</button>
+          <button class="tab-btn" data-tab="dividend">💰 배당주 분석</button>
+          <button class="tab-btn" data-tab="related">🧭 관련주 찾기</button>
+          <button class="tab-btn" data-tab="sector">🔄 주도 섹터 찾기</button>
+        </div>
+      </div>
+      <button class="tab-btn" data-tab="briefing" data-mkt="US">🌏 한국&amp;미국 브리핑</button>
       <button class="tab-btn" data-tab="econ">📑 경제지표 해석</button>
-      <button class="tab-btn" data-tab="sector">🔄 주도 섹터 찾기</button>
-      <!-- 내 계좌 비중은 항상 맨 아래(사용자 규칙: 새 탭은 이 위에 추가) -->
+      <!-- 내 계좌 비중은 항상 맨 아래(사용자 규칙: 새 탭은 이 위에 추가) — 관리자 메뉴만 그 아래(관리자에게만 보임) -->
       <button class="tab-btn" data-tab="pf">💼 내 계좌 비중</button>
+      <button class="tab-btn tab-admin" data-tab="admin" style="display:none">🔐 관리자</button>
       <button type="button" class="tab-arrow tab-arrow-r" data-step="1" aria-label="다음 탭">»</button>
     </nav>
     <div class="authbar" id="authbar"></div>
@@ -1138,9 +1192,16 @@ html.chart-fs-on,html.chart-fs-on body{overflow:hidden}
 
   <!-- 브리핑 탭 (한국/미국 공용, BRIEF_MKT로 구분) -->
   <div id="tab-briefing" style="display:none">
+    <div class="brf-mkts" id="brf-mkts"><button type="button" data-mkt="US">🇺🇸 미국 브리핑</button><button type="button" data-mkt="KR">🇰🇷 한국 브리핑</button></div>
     <div class="sub" id="brief-sub">오늘의 지수·급등락·매크로를 AI가 종합한 일일 증시 브리핑 · 참고용</div>
     <div id="briefing-body"><div class="muted" style="padding:20px 0">아래 버튼을 눌러 브리핑을 생성하세요.</div>
       <button type="button" id="brief-gen" class="tab-gen">📰 오늘의 브리핑 생성</button></div>
+  </div>
+
+  <!-- 관리자: 메뉴 숨기기·보이기 -->
+  <div id="tab-admin" style="display:none">
+    <div class="sub">회원·손님에게 보일 메뉴를 고르는 곳이에요. 끄면 다른 사람에게는 안 보이고, 관리자에게는 흐리게 보여요.</div>
+    <div class="card adm-card"><div id="adm-tabs"></div><div class="adm-msg" id="adm-msg"></div></div>
   </div>
 
   <!-- 기업 심층 분석 탭 -->
@@ -1453,6 +1514,7 @@ async function authRefresh(){
   try{ AUTH = await (await fetch("/api/auth/me")).json(); }
   catch(e){ AUTH = {enabled:false, user:null}; }
   renderAuthbar();
+  if(typeof applyUiHidden === "function") applyUiHidden();
 }
 function renderAuthbar(){
   const bar = $("#authbar");
@@ -1663,8 +1725,8 @@ function centerActiveTab(){
   const a = document.querySelector(".sidebar .tab-btn.active");
   if(a && a.scrollIntoView) a.scrollIntoView({inline:"center", block:"nearest", behavior:"smooth"});
 }
-function stepTab(dir){
-  const tabs = Array.prototype.slice.call(document.querySelectorAll(".sidebar .tab-btn"));
+function stepTab(dir){   // 보이는 메뉴(묶음 머리 포함)만 차례로
+  const tabs = Array.prototype.slice.call(document.querySelectorAll(".sidebar .tab-btn, .sidebar .grp-btn")).filter(t => t.offsetParent !== null);
   const cur = tabs.findIndex(t => t.classList.contains("active"));
   const nx = cur + dir;
   if(nx >= 0 && nx < tabs.length) tabs[nx].click();
@@ -1673,6 +1735,111 @@ document.querySelectorAll(".tab-arrow").forEach(b =>
   b.addEventListener("click", () => stepTab(parseInt(b.dataset.step, 10))));
 document.querySelectorAll(".sidebar .tab-btn").forEach(b =>
   b.addEventListener("click", () => setTimeout(centerActiveTab, 40)));
+
+// ---------- 메뉴 묶음(기업 가치평가 · 기업 기술적 분석) + 관리자 메뉴 숨기기 (2026-12-05) ----------
+const GRP_NAME = {val: "🏛️ 기업 가치평가", tech: "📉 기업 기술적 분석"};
+let UI_HIDDEN = [];
+let GRP_OPEN = {};
+try{ GRP_OPEN = JSON.parse(localStorage.getItem("hrc_grp_open") || "{}") || {}; }catch(e){}
+const isAdminUI = () => !!(AUTH && (!AUTH.enabled || (AUTH.user && AUTH.user.is_admin)));
+const tabKey = b => b.dataset.tab === "briefing" ? "briefing" : b.dataset.tab;
+function grpVisibleBtns(g){
+  return Array.prototype.slice.call(document.querySelectorAll(`.tab-grp[data-grp="${g}"] .tab-btn`)).filter(b => !b.classList.contains("ui-off") || isAdminUI());
+}
+function syncGroups(){
+  const act = document.querySelector(".sidebar .tab-btn.active");
+  const ag = act && act.closest(".tab-grp") ? act.closest(".tab-grp").dataset.grp : null;
+  document.querySelectorAll(".tab-grp").forEach(el => {
+    const g = el.dataset.grp, open = g === ag || !!GRP_OPEN[g];
+    el.classList.toggle("open", open);
+    el.querySelector(".grp-btn").classList.toggle("active", g === ag);
+  });
+  // 휴대폰: 묶음 안 메뉴를 화면 맨 위 줄로
+  let sn = document.getElementById("grp-subnav");
+  if(!sn){ sn = document.createElement("div"); sn.id = "grp-subnav"; sn.className = "grp-subnav"; document.querySelector("main.wrap").prepend(sn); }
+  if(ag){
+    sn.innerHTML = grpVisibleBtns(ag).map(b =>
+      `<button type="button" data-tab="${b.dataset.tab}" class="${b === act ? "on" : ""}">${b.innerHTML}</button>`).join("");
+    sn.dataset.grp = ag;
+  } else { sn.innerHTML = ""; sn.dataset.grp = ""; }
+}
+document.addEventListener("click", e => {
+  const sb = e.target.closest("#grp-subnav button[data-tab]");
+  if(sb){ const b = document.querySelector(`.sidebar .tab-btn[data-tab="${sb.dataset.tab}"]`); if(b) b.click(); return; }
+  const gb = e.target.closest(".grp-btn");
+  if(gb){
+    const g = gb.dataset.grp, el = gb.closest(".tab-grp");
+    if(document.documentElement.classList.contains("is-mobile")){   // 휴대폰: 묶음을 누르면 그 안 첫 메뉴(또는 지금 보던 것)로
+      const act = el.querySelector(".tab-btn.active") || grpVisibleBtns(g)[0];
+      if(act) act.click();
+      return;
+    }
+    const ag = el.querySelector(".tab-btn.active");
+    if(ag){ GRP_OPEN[g] = !el.classList.contains("open") ? true : false; if(!GRP_OPEN[g]) el.classList.remove("open"); else el.classList.add("open"); }
+    else { GRP_OPEN[g] = !el.classList.contains("open"); el.classList.toggle("open", GRP_OPEN[g]); }
+    try{ localStorage.setItem("hrc_grp_open", JSON.stringify(GRP_OPEN)); }catch(err){}
+    return;
+  }
+  const mb = e.target.closest("#brf-mkts button");
+  if(mb){ const b = document.querySelector('.sidebar .tab-btn[data-tab="briefing"]'); b.dataset.mkt = mb.dataset.mkt; b.click(); }
+});
+function applyUiHidden(){
+  const adm = isAdminUI();
+  document.querySelectorAll(".sidebar .tab-btn").forEach(b => {
+    const off = UI_HIDDEN.includes(tabKey(b));
+    b.classList.toggle("ui-off", off && adm);
+    if(b.dataset.tab === "admin") b.style.display = adm ? "" : "none";
+    else b.style.display = off && !adm ? "none" : "";
+  });
+  document.querySelectorAll(".tab-grp").forEach(el => {
+    const g = el.dataset.grp, offG = UI_HIDDEN.includes("grp:" + g);
+    const anyVis = Array.prototype.some.call(el.querySelectorAll(".tab-btn"), b => b.style.display !== "none");
+    el.style.display = (!adm && (offG || !anyVis)) ? "none" : "";
+    el.classList.toggle("ui-off", offG && adm);
+  });
+  // 손님이 숨긴 메뉴를 보고 있으면 첫 화면으로
+  const act = document.querySelector(".sidebar .tab-btn.active");
+  if(act && !adm && (act.style.display === "none" || (act.closest(".tab-grp") && act.closest(".tab-grp").style.display === "none"))){
+    const v = document.querySelector('.sidebar .tab-btn[data-tab="value"]'); if(v) v.click();
+  }
+  syncGroups();
+}
+async function uiTabsLoad(){
+  try{ const d = await (await fetch("/api/ui/tabs")).json(); UI_HIDDEN = d.hidden || []; }catch(e){ UI_HIDDEN = []; }
+  applyUiHidden();
+}
+function admTabsRender(){
+  const box = document.getElementById("adm-tabs"); if(!box) return;
+  if(!isAdminUI()){ box.innerHTML = `<div class="muted">관리자로 로그인해야 쓸 수 있어요.</div>`; return; }
+  const row = (key, label, sub) => `<label class="adm-row${sub ? " adm-in" : ""}"><span>${label}</span>
+    <input type="checkbox" data-k="${key}" ${UI_HIDDEN.includes(key) ? "" : "checked"}><i class="adm-sw"></i><em>${UI_HIDDEN.includes(key) ? "숨김" : "보임"}</em></label>`;
+  let h = "";
+  document.querySelectorAll(".sidebar .tabs > .tab-btn, .sidebar .tabs > .tab-grp").forEach(el => {
+    if(el.classList.contains("tab-grp")){
+      const g = el.dataset.grp;
+      h += row("grp:" + g, GRP_NAME[g] + " <small>(묶음 전체)</small>");
+      el.querySelectorAll(".tab-btn").forEach(b => h += row(tabKey(b), b.textContent.trim(), true));
+    } else if(el.dataset.tab !== "admin" && el.classList.contains("tab-btn")){
+      h += row(tabKey(el), el.textContent.trim());
+    }
+  });
+  box.innerHTML = h;
+}
+document.addEventListener("change", async e => {
+  const cb = e.target.closest("#adm-tabs input[data-k]"); if(!cb) return;
+  const k = cb.dataset.k, prev = UI_HIDDEN.slice();
+  UI_HIDDEN = cb.checked ? UI_HIDDEN.filter(x => x !== k) : UI_HIDDEN.concat([k]);
+  const msg = document.getElementById("adm-msg"); msg.textContent = "저장 중…";
+  try{
+    const r = await fetch("/api/ui/tabs", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({hidden: UI_HIDDEN})});
+    const d = await r.json();
+    if(!r.ok) throw new Error(d.error || "저장하지 못했어요.");
+    UI_HIDDEN = d.hidden || []; msg.textContent = "저장했어요 · " + (d.at || "");
+  }catch(err){ UI_HIDDEN = prev; msg.textContent = "⚠️ " + err.message; }
+  applyUiHidden(); admTabsRender();
+});
+
+uiTabsLoad();
 
 // ---------- 배당주 분석(별도 사이트) iframe 높이 맞춤 ----------
 window.addEventListener("message", (e) => {
@@ -2023,6 +2190,9 @@ document.querySelectorAll(".tab-btn").forEach(b => b.onclick = () => {
   $("#tab-sector").style.display = t === "sector" ? "" : "none";
   if(t === "sector" && window.sectorOpen) window.sectorOpen();
   $("#tab-pf").style.display = t === "pf" ? "" : "none";
+  $("#tab-admin").style.display = t === "admin" ? "" : "none";
+  if(t === "admin") admTabsRender();
+  syncGroups();
   if(t === "pf" && window.pfOpen) window.pfOpen();
   if(t === "chart" && !$("#chart-frame").src){   // 처음 열 때 한 번만 로드
     const local = /^(127\.0\.0\.1|localhost)$/.test(location.hostname);
@@ -2043,7 +2213,8 @@ document.querySelectorAll(".tab-btn").forEach(b => b.onclick = () => {
   }
   if(t === "deep") renderDeepTab();   // 회원 상태 반영 위해 열 때마다
   if(t === "briefing"){
-    const mkt = b.dataset.mkt || "KR";
+    const mkt = b.dataset.mkt || "US";
+    document.querySelectorAll("#brf-mkts button").forEach(x => x.classList.toggle("on", x.dataset.mkt === mkt));
     if(mkt !== BRIEF_MKT || !$("#briefing-body").dataset.loaded){
       BRIEF_MKT = mkt;
       $("#brief-sub").textContent = (mkt==="US"?"미국":"한국")
@@ -5400,7 +5571,8 @@ function uploadFactset(inp){
 
 function render(d){
   document.getElementById("snp-updated").innerHTML =
-    `업데이트: <b>${esc(d.updated)}</b>${d.cached?' (캐시)':''}`;
+    `업데이트: <b>${esc(d.updated)}</b>${d.cached?' (캐시)':''}` +
+    ((d.captions||{}).multpl ? ` <span style="color:#b45309">· ⚠️ multpl.com 접속 불가 → ${[d.captions.multpl.pe&&("PER "+esc(d.captions.multpl.pe)), d.captions.multpl.eps&&("EPS "+esc(d.captions.multpl.eps))].filter(Boolean).join("·")} 기준 ${d.captions.multpl.src.includes("archive")?"웹 아카이브 ":""}보관본으로 표시 중</span>` : "");
   const pe=d.pe;
   if(!pe){
     document.getElementById("snp-app").innerHTML =
@@ -5408,6 +5580,8 @@ function render(d){
     return;
   }
   const curK=currentBandK(pe);
+  const fpe=d.fwd_pe;
+  const fDef=fpe ? BAND_DEFS.find(x=>x.k===currentBandK(fpe)) : null;
   const curDef=BAND_DEFS.find(x=>x.k===curK);
   const eps=d.eps||{};
   const macro=d.macro||{};
@@ -5482,6 +5656,10 @@ function render(d){
       <div class="c ${curDef.cls}">${curDef.act}</div></div>
     <div class="kpi"><div class="k">추정 EPS(TTM)</div><div class="v">${eps.ttm!=null?f2(eps.ttm):'-'}</div>
       <div class="c" style="color:var(--muted)">${eps.asof?esc(eps.asof):''}</div></div>
+    ${fpe?`<div class="kpi"><div class="k">현재 선행 PER (12개월)</div><div class="v">${f2(fpe.current)}</div>
+      <div class="c ${fDef.cls}">${fDef.name}</div></div>
+    <div class="kpi"><div class="k">선행 PER 위치</div><div class="v">${fpe.z>0?'+':''}${f2(fpe.z)}σ</div>
+      <div class="c" style="color:var(--muted)">평균 ${f2(fpe.mean)} · σ ${f2(fpe.std)}</div></div>`:''}
   </div>
 
   <div class="card chart">
@@ -5491,6 +5669,21 @@ function render(d){
     ${chartSVG(pe)}
     <div class="snp-period-note">${periodNote(d.period)}</div>
   </div>
+
+  ${fpe ? `<div class="card chart">
+    <h2>①-2 S&P500 선행 PER 추이 · 평균 ±σ 밴드</h2>
+    <div class="desc"><b>선행 PER</b> = 지수 ÷ 앞으로 12개월 예상 EPS(애널리스트 컨센서스). 이미 나온 이익으로 계산한 위의 PER(후행)과 달리 <b>시장이 미래 이익에 얼마를 쳐주는지</b>를 봅니다.
+      ${esc(fpe.start)} ~ ${esc(fpe.end)} · ${fpe.points}개월.</div>
+    <div class="snp-period">${periodBtns(d)}</div>
+    <div class="snp-eps-stat">
+      <span>현재 <b>${f2(fpe.current)}</b></span>
+      <span>기간 평균 <b>${f2(fpe.mean)}</b></span>
+      ${fpe.avg5!=null?`<span>FactSet 5년 평균 <b>${f2(fpe.avg5)}</b></span>`:''}
+      ${fpe.avg10!=null?`<span>FactSet 10년 평균 <b>${f2(fpe.avg10)}</b></span>`:''}
+    </div>
+    ${chartSVG(fpe)}
+    <div class="snp-period-note">ℹ️ 출처: FactSet Earnings Insight 주간 보고서(매달 1개, 이번 달은 최신 주 ${esc(fpe.asof||'')}). 선행 자료는 ${fpe.min_year}년부터라 '최근 20년·2000년~·전체'를 골라도 ${fpe.min_year}년부터 그립니다. 같은 시기 후행 PER보다 보통 낮게 나옵니다(예상 이익이 더 크므로).</div>
+  </div>` : ''}
 
   ${d.eps_hist ? `<div class="card chart">
     <h2>② S&P500 EPS 추이 · 주당순이익(TTM)</h2>
