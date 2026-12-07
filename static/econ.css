@@ -381,3 +381,24 @@ html.is-mobile #tab-econ .ec-nav button{flex:1;justify-content:center;padding:11
 #tab-econ .mm-stage h2{display:block}
 #tab-econ .mm-ref h2,#tab-econ .mm-read .lab{flex-wrap:wrap;row-gap:2px}
 #tab-econ .mm-ref h2 small{flex-basis:100%;margin-left:0}
+
+/* 🖥️ GPU 임대료 카드 5개 */
+#tab-econ .gp-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin:12px 0}
+#tab-econ .gp-cards .mm-kc p{font-size:12.5px;margin:6px 0}
+
+/* 🔍 GPU 수요 vs 공급 판별 */
+#tab-econ .dg h2{margin:4px 0 6px}
+#tab-econ .dg-rows{display:grid;gap:10px}
+#tab-econ .dg-row{display:grid;grid-template-columns:170px 1fr;gap:12px;border:1px solid #e4e7ec;border-radius:12px;padding:12px 14px;background:#fff}
+#tab-econ .dg-row.dg-d{border-left:5px solid #e8590c}#tab-econ .dg-row.dg-s{border-left:5px solid #1f6feb}#tab-econ .dg-row.dg-n{border-left:5px solid #ced4da}
+#tab-econ .dg-t b{display:block;font-size:15px}#tab-econ .dg-t small{color:#6b7280}
+#tab-econ .dg-b{font-size:13.5px;line-height:1.55}
+#tab-econ .dg-badge{display:inline-block;font-weight:800;font-size:12.5px;padding:2px 8px;border-radius:999px;background:#f1f3f5;margin-bottom:4px}
+#tab-econ .dg-d .dg-badge{background:#fff0e6;color:#c2410c}#tab-econ .dg-s .dg-badge{background:#e7f0ff;color:#1d4ed8}
+#tab-econ .dg-now{font-weight:700;color:#1d2433}
+#tab-econ .dg-hist{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+#tab-econ .dg-hist span{display:inline-flex;flex-direction:column;align-items:center;min-width:40px;padding:3px 4px;border-radius:8px;background:#f1f3f5;font-weight:800}
+#tab-econ .dg-hist span i{font-style:normal;font-weight:600;font-size:10.5px;color:#6b7280}
+#tab-econ .dg-hist .dg-up{background:#fde8e8;color:#b91c1c}#tab-econ .dg-hist .dg-down{background:#e7f0ff;color:#1d4ed8}
+@media (max-width:720px){#tab-econ .dg-row{grid-template-columns:1fr;gap:6px}}
+

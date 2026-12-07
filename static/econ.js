@@ -64,7 +64,7 @@
     }
     cur = [view, id || ""];
     destroy();
-    const V = {i: indicator, g: group, r: report, f: fedHome, fp: fedPersonPage, fs: fedSpeech, s: spreadPage, a: aiPageV, w: aiwPageV, m: memPage, c: cuPage, o: otherList, od: otherOne, hr: hmrList};
+    const V = {i: indicator, g: group, r: report, f: fedHome, fp: fedPersonPage, fs: fedSpeech, s: spreadPage, a: aiPageV, w: aiwPageV, m: memPage, g: gpuPage, c: cuPage, o: otherList, od: otherOne, hr: hmrList};
     (V[view] || home)(id);
     if(view !== "h") addNav();
     if(back && back.y != null) window.scrollTo(0, back.y);
@@ -95,7 +95,7 @@
     const up = D.filter(i => i.next_release && i.next_release >= today()).sort((a, b) => a.next_release < b.next_release ? -1 : 1);
     const name = id => (G().some(g => g.id === id) ? "🧩 " : "") + nameOf(id);
     let h = `<div class="ec-hub">${FP().length ? `<a href="#" data-go="f"><b>🏛️ 연준 인사 발언</b><span>매파 ↔ 비둘기 위치 · 발언 종합 · 인사별 기록</span></a>` : ""}
-      <a href="#" data-go="w"><b>🛰️ AI 위험 추적</b><span>AI 리스크 계기판 · 신용 스프레드 · 메모리 가격 · 공장 가동률</span></a></div>
+      <a href="#" data-go="w"><b>🛰️ AI 위험 추적</b><span>AI 리스크 계기판 · 신용 스프레드 · 메모리 가격 · GPU 임대료 · 공장 가동률</span></a></div>
     <div class="home-top">
       <div class="panel"><h2 style="margin-top:0">📝 최근 해석 <small>${reps.length ? reps.length + "건" : ""}</small></h2>
         ${reps.length ? `<div class="rlist">${reps.slice(0, 6).map(r => `<a href="#" data-go="r:${esc(r.id)}"><div class="dt"><b>${esc((r.release || "").slice(5).replace("-", "/"))}</b>발표</div>
@@ -737,7 +737,7 @@
         ${line("② AI 주식 vs 시장", P("mkt").items, M.m ? `AI 인프라 고점 대비 ${M.m.ai_dd}% · 시장 대비 3개월 ${M.m.ai_rel_3m}%` : "")}
         ${line("③ 쏠림", P("conc").items, M.m ? `시총가중÷동일가중 3년 중 ${M.m.conc_pct3y}%` : "")}
         ${line("④ 약한 고리", P("weak").items, M.m ? `빚으로 짓는 곳 vs 하이퍼스케일러 3개월 ${M.m.weak_rel_3m}% · BIZD 고점 대비 ${M.m.bizd_dd}%` : "")}
-        ${line("⑤ 수요 확인", P("demand").items, M.tsmc_3m != null ? `TSMC 월매출 전년비 3개월 평균 ${M.tsmc_3m}%${M.m && M.m.mem_3m != null ? ` · D램 현물가 3개월 ${M.m.mem_3m > 0 ? "+" : ""}${M.m.mem_3m}%` : ""}${M.m && M.m.cu_6m != null ? ` · 반도체 가동률 6개월 ${M.m.cu_6m > 0 ? "+" : ""}${M.m.cu_6m}%p` : ""}` : "")}</div>`;
+        ${line("⑤ 수요 확인", P("demand").items, M.tsmc_3m != null ? `TSMC 월매출 전년비 3개월 평균 ${M.tsmc_3m}%${M.m && M.m.mem_3m != null ? ` · D램 현물가 3개월 ${M.m.mem_3m > 0 ? "+" : ""}${M.m.mem_3m}%` : ""}${M.m && M.m.cu_6m != null ? ` · 반도체 가동률 6개월 ${M.m.cu_6m > 0 ? "+" : ""}${M.m.cu_6m}%p` : ""}${M.m && M.m.gpu_1m != null ? ` · GPU 임대료 1개월 ${M.m.gpu_1m > 0 ? "+" : ""}${M.m.gpu_1m}%` : ""}` : "")}</div>`;
   }
   // 🌡️ 온도계(공포탐욕지수 모양 반원 게이지) — 점수 0~100(높을수록 위험), ai_gauge.py
   const AI_GB = [[0, 20, "#2b8a3e", "안정"], [20, 40, "#82c91e", "낮음"], [40, 60, "#f59f00", "주의"], [60, 80, "#f76707", "경계"], [80, 100, "#c92a2a", "위험"]];
@@ -917,7 +917,7 @@
         plugins: {legend: {labels: {boxWidth: 12}}, tooltip: {callbacks: {label: c => `${c.dataset.label}: ${c.parsed.y ?? "-"}${unit === "%" ? "%" : ""}`}}},
         scales: {y: {ticks: {callback: v => +(+v).toFixed(4) + (unit === "%" ? "%" : "")}, grid: {color: "#eef0f3"}}, x: {grid: {display: false}, ticks: {maxTicksLimit: 12}}}}});
   }
-  const AIW_TABS = [["w", "🛰️ 한눈에"], ["a", "🤖 AI 리스크 계기판"], ["s", "💳 신용 스프레드"], ["m", "💾 메모리 가격"], ["c", "🏭 공장 가동률"]];
+  const AIW_TABS = [["w", "🛰️ 한눈에"], ["a", "🤖 AI 리스크 계기판"], ["s", "💳 신용 스프레드"], ["m", "💾 메모리 가격"], ["g", "🖥️ GPU 임대료"], ["c", "🏭 공장 가동률"]];
   function aiwNav(cur){
     return `<div class="crumb"><a href="#" data-go="h">경제지표 홈</a> › <a href="#" data-go="w">🛰️ AI 위험 추적</a>${cur !== "w" ? ` › ${esc((AIW_TABS.find(t => t[0] === cur) || ["", ""])[1])}` : ""}</div>
       <nav class="aiw-tabs">${AIW_TABS.map(([k, t]) => `<a href="#" data-go="${k}" class="${k === cur ? "on" : ""}">${t}</a>`).join("")}</nav>`;
@@ -928,21 +928,22 @@
   const pc = (v, u = "%") => v == null ? "-" : `<span class="${v < 0 ? "sp-dn" : v > 0 ? "sp-up" : ""}">${v > 0 ? "+" : ""}${v}${u}</span>`;
   async function aiwData(){
     const s = await spLoad(), a = B.ai_risk;
-    return {a: a && a.signals ? a : null, s: s && !s.error ? s : null, m: a && a.semis};
+    return {a: a && a.signals ? a : null, s: s && !s.error ? s : null, m: a && a.semis, g: a && a.gpu && a.gpu.items && a.gpu.items.length ? a.gpu : null};
   }
   function aiwSigs(list){ return `<div class="ai-its">${(list || []).map(aiMItem).join("")}</div>`; }
 
   // 홈 화면 한 칸(접기) — 네 갈래 숫자 한 줄씩 + 탭으로
   async function aiwHomeV(){
-    const {a, s, m} = await aiwData();
+    const {a, s, m, g} = await aiwData();
     const el = document.getElementById("ec-sslot"); if(!el || cur[0] !== "h") return;
     if(!a && !s) return;
     const G = a && a.gauges && a.gauges.overall, T = s && s.transfer, mi = m ? m.mem.items[0] : null, ci = m ? m.cu.items[0] : null;
-    el.innerHTML = `<div class="panel ec-aih"><h2 style="margin-top:0">🛰️ AI 위험 추적 <small>AI 리스크 계기판 · 신용 스프레드 · 메모리 가격 · 공장 가동률</small></h2>
+    el.innerHTML = `<div class="panel ec-aih"><h2 style="margin-top:0">🛰️ AI 위험 추적 <small>AI 리스크 계기판 · 신용 스프레드 · 메모리 가격 · GPU 임대료 · 공장 가동률</small></h2>
       <div class="aiw-mini">
         ${G ? `<a href="#" data-go="a"><small>🤖 AI 리스크 온도계</small><b>${Math.round(G.score)}</b><span class="stance ${gCls(G.band)}">${esc(G.band)}</span></a>` : ""}
         ${T ? `<a href="#" data-go="s"><small>💳 하이일드 스프레드</small><b>${(Object.values(s.latest).find(x => x.short === "하이일드") || Object.values(s.latest)[0]).last.toFixed(2)}%</b><span class="stance ${STAGE_CLS[T.stage] || ""}">${esc(T.stage)}</span></a>` : ""}
         ${mi ? `<a href="#" data-go="m"><small>💾 ${esc(mi.short)} 현물가</small><b>$${mi.last}</b><span>3달 ${pc(mi.chg_3m)}</span></a>` : ""}
+        ${g ? (x => `<a href="#" data-go="g"><small>🖥️ ${esc(x.short)} 임대료(1시간)</small><b>$${x.last.toFixed(2)}</b><span>1달 ${pc(x.chg_1m)}</span></a>`)(g.items[0]) : ""}
         ${ci ? `<a href="#" data-go="c"><small>🏭 ${esc(ci.short)} 가동률</small><b>${ci.last}%</b><span>6달 ${pc(ci.chg_6m, "%p")}</span></a>` : ""}
       </div><div style="text-align:right;margin-top:8px"><a href="#" data-go="w" style="font-size:13px;font-weight:800">AI 위험 추적 전체 보기 →</a></div></div>`;
     bindNav();
@@ -950,7 +951,7 @@
 
   async function aiwPageV(){
     root().innerHTML = `<p class="muted">불러오는 중…</p>`;
-    const {a, s, m} = await aiwData(); if(cur[0] !== "w") return;
+    const {a, s, m, g} = await aiwData(); if(cur[0] !== "w") return;
     const G = a && a.gauges && a.gauges.overall, T = s && s.transfer;
     root().innerHTML = `${aiwNav("w")}<h1 style="margin-bottom:4px">🛰️ AI 위험 추적</h1>
       <p class="muted" style="margin:0 0 14px">10월 FOMC 의사록이 짚은 AI발 위험을 한곳에서 따라가요 — 돈(빅테크 빚·리스), 시장(주가·쏠림·약한 고리), 신용(회사채 가산금리), 수요(TSMC·메모리 값·공장 가동률). 판단 기준 숫자는 히르찬의 판단 기준이에요(공식 기준 아님).</p>
@@ -965,7 +966,9 @@
         ${m ? `<div class="panel"><h2 style="margin:0 0 8px">💾 메모리 가격 <small>현물가 세션 평균</small></h2>
           <div class="sp-head"><span>${m.signals.filter(x => x.key === "mem" || x.key === "mod").map(x => `${(AI_LV[x.level] || ["⚪"])[0]} ${esc(x.name)} ${pc(x.value)}`).join(" · ")}</span><a href="#" data-go="m">그래프·전체 보기 →</a></div>${m.mem.stage ? `<p class="aiw-one">🧭 지금 ${esc(m.mem.stage.head)} — ${esc(m.mem.stage.text)}</p>` : m.mem.read ? `<p class="aiw-one">🧭 ${esc(m.mem.read.head)}</p>` : ""}
           <div class="sp-mini">${m.mem.items.filter(x => x.short === "DDR5 16Gb" || x.short.startsWith("서버 모듈")).map(x => `<div><small>${x.short === "DDR5 16Gb" ? "🔹 DDR5 칩" : "🔸 서버 모듈"}</small><b>$${x.last.toLocaleString("en-US")}</b><span>1달 ${pc(x.chg_1m)}</span><i>3달 ${pc(x.chg_3m)}</i></div>`).join("")}</div>
+          ${(ct => ct ? `<p class="aiw-one">📑 고정거래가 DDR4 8Gb $${ct.last}(${esc(ct.month)}, 지난달 ${pc(ct.chg_1m)})${ct.premium != null ? ` · 현물이 고정보다 ${pc(ct.premium)}` : ""}</p>` : "")(((m.contract || {}).items || []).find(x => x.short === "DDR4 8Gb 칩"))}
           <p class="muted" style="font-size:12px;margin:6px 0 0">DDR4·PC 모듈·낸드는 메모리 화면 '참고 품목'에</p></div>
+        ${g ? gpuPanel(g) : ""}
         <div class="panel"><h2 style="margin:0 0 8px">🏭 공장 가동률 <small>미국·한국 · 미국 ${esc(m.cu.items[0].date.slice(0, 7))}</small></h2>
           <div class="sp-head"><span>${m.signals.filter(x => x.key === "cu").map(x => `${(AI_LV[x.level] || ["⚪"])[0]} ${esc(x.name)} ${pc(x.value, "%p")}`).join("")}</span><a href="#" data-go="c">그래프·전체 보기 →</a></div>${m.cu.read ? `<p class="aiw-one">🧭 ${esc(m.cu.read.head)}</p>` : ""}
           <div class="sp-mini">${m.cu.items.map(x => `<div><small>🇺🇸 ${esc(x.short)}</small><b>${x.last}%</b><span>6달 ${pc(x.chg_6m, "%p")}</span><i>2000년 이후 평균 ${x.avg_2000}%</i></div>`).join("")}${((m.cu.kr || {}).items || []).filter(x => x.id === "KR_SEMI_IDX" || x.id === "KR_MFG_CU").map(x => `<div><small>🇰🇷 ${esc(x.id === "KR_SEMI_IDX" ? "반도체 지수(3달 평균)" : "제조업")}</small><b>${x.unit === "%" ? x.last + "%" : x.avg3}</b><span>${x.unit === "%" ? "1년 전 같은 달 " + (x.yoy_month > 0 ? "+" : "") + x.yoy_month + "%p" : "직전 3달 " + (x.chg_3m > 0 ? "+" : "") + x.chg_3m + "%"}</span><i>2000년 이후 평균 ${x.avg_2000}${x.unit === "%" ? "%" : ""}</i></div>`).join("")}</div></div>` : ""}
@@ -977,6 +980,13 @@
 
   // 🧭 해석 패널 — semis.py의 mem_read/cu_read(규칙) + 고정 '읽는 법'
   const AIW_HOW = {
+  gpu: ["GPU 임대료 = 데이터센터 GPU 1장을 1시간 빌리는 값(달러). 실제로 거래된 값들의 평균이라 회사 홈페이지 정가보다 낮게 나와요.",
+        "하루하루 ±10%씩 출렁여서, 1주·1달·3달 변화는 '7일 평균'끼리 비교해요.",
+        "새 GPU(B200·B300)가 나오면 옛 GPU(H100·A100) 값은 원래 내려가요(세대교체). 그래서 옛 GPU만 빠지는지, 새 GPU까지 같이 빠지는지를 함께 봐요 — 같이 빠지면 연산 수요가 식는 쪽이에요.",
+        "B200 ÷ H100 배수 = 최신 GPU에 붙는 웃돈. 배수가 커지면 '새 것만 찾는다', 작아지면 새 것도 흔해졌다는 뜻이에요.",
+        "GPU 임대 회사(코어위브·네비우스 등)는 GPU를 담보로 빚을 내고 임대료로 갚아요. 임대료가 빨리 떨어지면 이 회사들 빚 부담이 먼저 커져요 — 🤖 계기판 ④ 약한 고리와 같이 보세요.",
+        "출처는 Ornn Data의 무료 지수(최근 3개월만 공개)라, 이 노트가 매일 받아 쌓아요. 2026-06 이전 기록은 없어요.",
+        "🌡️ AI 리스크 온도계 ⑤ 수요 확인에 'H100·B200 1달 변화 평균'(7일 평균 기준)으로 들어가요 — 🟡 −5% 아래 · 🔴 −15% 아래. 2026-06 이전 온도계 기록엔 이 값이 없어요."],
     gap: ["BB−BBB = 하이일드 맨 위(BB)와 투자등급 맨 아래(BBB)의 가산금리 차이예요. '투자등급 문턱'을 사이에 둔 두 등급이라, 이 차이가 벌어지면 시장이 하이일드 쪽만 따로 위험하게 본다는 뜻이에요.",
           "CCC−BB = 하이일드 안에서 가장 약한 회사와 가장 우량한 회사의 차이. 이게 먼저 벌어지고(바닥 스트레스) 다음에 BB−BBB가 벌어지면(위쪽으로 번짐) 신용 스트레스가 위 등급으로 올라오는 순서예요.",
           "벌어진 이유는 두 다리로 나눠 봐요 — BB가 올라서인지, BBB가 내려서인지. 위험 회피 날엔 BBB는 국채처럼(금리 내림), BB는 주식처럼(금리 오름) 움직여 차이가 확 벌어져요.",
@@ -1039,6 +1049,7 @@
         <span style="margin-left:auto" class="muted">${esc(M.source)} · 받은 시각 ${esc(j.made)}</span></div>
       <div class="sp-two"><div class="chartbox"><h3>칩 vs 서버 모듈 — 같은 날 = 100</h3><div class="cv"><canvas id="mm-c5"></canvas></div><div class="src">모듈 선이 칩 선보다 먼저 꺾이면 품귀 웃돈이 빠지는 중 · 1년 전(기록이 그보다 짧으면 둘 다 기록이 있는 첫날) = 100</div></div>
         <div class="chartbox"><h3>1달 변화율 — 칩·서버 모듈 (%)</h3><div class="cv"><canvas id="mm-c6"></canvas></div><div class="src">점선: 0%(칩이 아래로 가면 ③) · −5%(서버 모듈 🟡·①) · −15%(서버 모듈 🔴)</div></div></div>
+      ${memContract(j.contract)}
       ${R ? `<details class="panel fold ai-narr mm-read" data-fold="memread"${memFoldOpen("memread") ? " open" : ""}><summary><div><div class="lab">🧭 자세한 해석 <small>DDR4·낸드까지 포함 · 숫자가 바뀌면 문장도 규칙대로 다시 써져요</small></div><h2 style="margin:4px 0 0">${(AI_LV[R.level] || ["⚪"])[0]} ${esc(R.head)}</h2></div></summary>
         ${R.paras.map(x => `<p>${esc(x)}</p>`).join("")}<p style="margin-top:10px"><b>👀 앞으로 볼 것</b></p><ul class="aiw-watch">${R.watch.map(w => `<li>${esc(w)}</li>`).join("")}</ul>
         <details class="aiw-how"><summary>📖 이 화면 읽는 법</summary><ul>${AIW_HOW.mem.map(w => `<li>${esc(w)}</li>`).join("")}</ul></details></details>` : ""}
@@ -1055,6 +1066,7 @@
         <div class="chartbox" style="margin-top:12px"><h3>낸드 웨이퍼 현물가 ($)</h3><div class="cv"><canvas id="mm-c2"></canvas></div><div class="src">512Gb·256Gb TLC 웨이퍼</div></div>
         <details style="margin-top:12px"><summary><b>📋 ${esc(last)} 받은 전체 품목</b></summary><table class="hist">${Object.entries(H[last] || {}).map(([k, v]) => `<tr><td style="text-align:left">${esc(k)}</td><td>$${v}</td></tr>`).join("")}</table></details></details>`;
     bindNav();
+    memContractCharts(j.contract);
     const days = {"3m": 92, "1y": 366, "all": 99999}[MEM_RANGE];
     const cut = new Date(Date.now() - days * 864e5).toISOString().slice(0, 10);
     const dates = Object.keys(H).sort().filter(d => d >= cut);
@@ -1085,6 +1097,94 @@
     lc("mm-c3", D.map(x => ({label: x.short, color: MEM_COL[x.short], data: chgN(x.series, 91)})), "%", [{value: 0, label: "0%"}, {value: -15, label: "−15%"}]);
     root().querySelectorAll("details.fold[data-fold]").forEach(d => d.addEventListener("toggle", () => { try{ localStorage.setItem("econ:fold:" + d.dataset.fold, d.open ? "1" : "0"); }catch(e){} }));
     root().querySelectorAll("[data-r]").forEach(b => b.onclick = () => { MEM_RANGE = b.dataset.r; destroy(); memPage(); addNav(); });
+  }
+
+  // 🖥️ GPU 임대료 — gpu_rent.py(Ornn OCPI). 변화율은 7일 평균 기준
+  const GPU_COL = {"H100": "#9b1c31", "H200": "#e8590c", "B200": "#1f3a68", "B300": "#7c3aed", "A100": "#9aa1ab"};
+  function gpuPanel(g){
+    const I = g.items, h = I[0];
+    return `<div class="panel"><h2 style="margin:0 0 8px">🖥️ GPU 임대료 <small>1시간·GPU 1장 · ${esc(h.date)} 기준</small></h2>
+      <div class="sp-head"><span>${g.signals.map(x => `${(AI_LV[x.level] || ["⚪"])[0]} ${esc(x.name)} ${pc(x.value)}`).join(" · ")}</span><a href="#" data-go="g">그래프·전체 보기 →</a></div>${g.read ? `<p class="aiw-one">🧭 ${esc(g.read.head)}</p>` : ""}
+      <div class="sp-mini">${I.filter(x => ["H100", "B200", "B300"].includes(x.short)).map(x => `<div><small>${esc(x.short)}</small><b>$${x.last.toFixed(2)}</b><span>1달 ${pc(x.chg_1m)}</span><i>최고 대비 ${pc(x.from_hi)}</i></div>`).join("")}</div>
+      ${g.diag ? `<p class="aiw-one">🔍 왜 빠지나: ${esc(g.diag.head)}</p>` : ""}
+      <p class="muted" style="font-size:12px;margin:6px 0 0">변화율은 7일 평균 기준 · H200·A100은 GPU 임대료 화면에</p></div>`;
+  }
+  let GPU_RANGE = "all";
+  function gpuPage(){
+    const j = (B.ai_risk || {}).gpu || {error: "아직 받은 자료가 없어요."};
+    if(j.error){ root().innerHTML = aiwNav("g") + `<p>${esc(j.error)}</p>`; return; }
+    const I = j.items, h = I.find(x => x.short === "H100") || I[0], b2 = I.find(x => x.short === "B200");
+    root().innerHTML = `${aiwNav("g")}<h1 style="margin-bottom:4px">🖥️ GPU 임대료</h1>
+      <p class="muted" style="margin:0 0 14px">AI 데이터센터 GPU 1장을 1시간 빌리는 값(달러)이에요. AI 연산 수요가 공급보다 많으면 오르고, GPU가 너무 많이 깔리면 내려요. <b>GPU를 담보로 빚을 내 짓는 회사(코어위브·네비우스 등)에게는 매출이자 담보 가치</b>라, 임대료가 빨리 빠지면 그쪽부터 아파요.</p>
+      ${aiwRead(j.read, "gpu")}${gpuDiag(j.diag)}<div class="panel">${aiwSigs(j.signals)}${j.demand_1m != null ? `<p class="muted" style="font-size:12.5px;margin:8px 0 0">🌡️ 온도계 ⑤ 수요 확인에 들어가는 값: <b>H100·B200 1달 변화 평균 ${pc(j.demand_1m)}</b> <a href="#" data-go="a">계기판 보기 →</a></p>` : ""}</div>
+      <div class="gp-cards">${I.map(x => `<div class="mm-kc"><div class="t"><b style="color:${GPU_COL[x.short]}">●</b> ${esc(x.short)} <small>${esc(x.name)}</small></div>
+        <div class="v">$${x.last.toFixed(2)}</div><div class="c">1달 ${pc(x.chg_1m)} <small>1주 ${pc(x.chg_1w)} · 3달 ${pc(x.chg_3m)}</small></div>
+        <p>${esc(x.why)}</p><small class="muted">7일 평균 $${x.ma7 != null ? x.ma7.toFixed(2) : "-"} · 최고 $${x.hi.toFixed(2)}(${esc(x.hi_date)}) 대비 ${pc(x.from_hi)} · 기록 ${esc(x.first_date)}~</small></div>`).join("")}</div>
+      <div class="sp-bar"><span>기간</span>${[["1m", "1개월"], ["3m", "3개월"], ["all", "전체"]].map(([k, t]) => `<button type="button" data-r="${k}" class="${GPU_RANGE === k ? "on" : ""}">${t}</button>`).join("")}
+        <span style="margin-left:auto" class="muted">${esc(j.source)} · 받은 시각 ${esc(j.made)}</span></div>
+      <div class="chartbox"><h3>H100 임대료 — 하루 값 vs 7일 평균 ($/시간)</h3><div class="cv" style="height:280px"><canvas id="gp-c1"></canvas></div><div class="src">옅은 선 = 하루 확정값(출렁임 큼) · 굵은 선 = 7일 평균(변화율·신호는 이걸로)</div></div>
+      <div class="sp-two"><div class="chartbox"><h3>GPU별 임대료 — 7일 평균 ($/시간)</h3><div class="cv"><canvas id="gp-c2"></canvas></div><div class="src">새 GPU일수록 비싸요 · 옛 GPU만 빠지면 세대교체, 같이 빠지면 수요 둔화</div></div>
+        <div class="chartbox"><h3>최신 GPU 웃돈 — B200 ÷ H100 (배)</h3><div class="cv"><canvas id="gp-c3"></canvas></div><div class="src">7일 평균끼리 나눔 · 커지면 '새 것만 찾는다', 작아지면 새 것도 흔해짐</div></div></div>
+      <div class="panel"><div style="overflow-x:auto"><table class="hist"><thead><tr><th>GPU</th><th>지금($)</th><th>7일 평균</th><th>하루</th><th>1주</th><th>1달</th><th>3달</th><th>기록 중 최고</th><th>최고 대비</th><th>기준일</th></tr></thead><tbody>
+        ${I.map(x => `<tr><td style="text-align:left"><b style="color:${GPU_COL[x.short]}">●</b> ${esc(x.short)}</td><td><b>${x.last.toFixed(2)}</b></td><td>${x.ma7 != null ? x.ma7.toFixed(2) : "-"}</td><td>${pc(x.chg_1d)}</td><td>${pc(x.chg_1w)}</td><td>${pc(x.chg_1m)}</td><td>${pc(x.chg_3m)}</td><td>${x.hi.toFixed(2)} <small class="muted">${esc(x.hi_date)}</small></td><td>${pc(x.from_hi)}</td><td>${esc(x.date)}</td></tr>`).join("")}
+        </tbody></table></div><p class="muted" style="font-size:12.5px;margin:8px 0 0">1주·1달·3달은 7일 평균 기준, '하루'는 전날 확정값 대비. 출처: <a href="${esc(j.source_url)}" target="_blank" rel="noopener">Ornn Data GPU 지수</a> — 무료 공개분은 최근 3개월이라 노트가 매일 받아 쌓고, 그 앞(2026-06~)은 웹 아카이브 사본으로 채웠어요. 판단 기준(🟡·🔴)은 히르찬 기준이에요.</p></div>`;
+    const days = {"1m": 31, "3m": 92, "all": 99999}[GPU_RANGE];
+    const cut = new Date(Date.now() - days * 864e5).toISOString().slice(0, 10);
+    const all = [...new Set(I.flatMap(x => Object.keys(x.series)))].sort().filter(d => d >= cut);
+    const lc = (id, sets, refs) => { const el = document.getElementById(id); if(!el) return; const c = aiwLC(el, all, sets, null, "", refs); c.data.labels = all; c.options.elements = {point: {radius: 0}}; c.update(); charts.push(c); return c; };
+    bindNav();
+    if(h){
+      const c = lc("gp-c1", [{label: "H100 7일 평균", color: GPU_COL.H100, data: h.series_ma7}, {label: "H100 하루", color: "#e6a5ae", data: h.series}]);
+      if(c){ c.data.datasets[1].borderWidth = 1; c.update(); }
+    }
+    lc("gp-c2", I.map(x => ({label: x.short, color: GPU_COL[x.short], data: x.series_ma7})));
+    if(h && b2){
+      const r = Object.fromEntries(all.map(d => [d, h.series_ma7[d] && b2.series_ma7[d] ? +(b2.series_ma7[d] / h.series_ma7[d]).toFixed(2) : null]));
+      lc("gp-c3", [{label: "B200 ÷ H100", color: GPU_COL.B200, data: r}]);
+    }
+    document.querySelectorAll("[data-r]").forEach(b => b.onclick = () => { GPU_RANGE = b.dataset.r; destroy(); gpuPage(); addNav(); });
+  }
+
+  // 🔍 왜 빠지나? 수요 vs 공급 (gpu_rent.diagnose)
+  const DG_SIDE = {demand: ["🟠", "수요 둔화 쪽", "dg-d"], supply: ["🔵", "공급 확대 쪽", "dg-s"]};
+  const DG_DIR = {up: "↑", flat: "→", down: "↓"};
+  function gpuDiag(D){
+    if(!D) return "";
+    return `<div class="panel dg"><div class="lab">🔍 왜 빠지나? 수요 둔화 vs 공급 확대 <small>히르찬 기준</small></div>
+      <h2>${esc(D.head)}</h2><p class="muted" style="font-size:12.5px;margin:0 0 10px">${esc(D.note)}</p>
+      <div class="dg-rows">${D.rows.map(r => { const [ic, lab, cls] = DG_SIDE[r.side] || ["⚪", "판단 보류", "dg-n"];
+        return `<div class="dg-row ${cls}"><div class="dg-t"><b>${esc(r.title)}</b><small>${esc(r.q)}</small></div>
+          <div class="dg-b"><span class="dg-badge">${ic} ${lab}</span><div class="dg-now">${esc(r.now)}</div><div>${esc(r.text)}</div>
+          ${r.hist && r.hist.length ? `<div class="dg-hist">${r.hist.map(h => `<span class="dg-${h.dir}" title="${esc(h.size)}"><i>${esc(h.m.slice(2).replace("-", "."))}</i>${DG_DIR[h.dir] || "?"}</span>`).join("")}</div>` : ""}
+          <small class="muted">기준: ${esc(r.rule)}${r.source ? ` · 출처: ${esc(r.source)}` : ""}</small></div></div>`; }).join("")}</div></div>`;
+  }
+
+  // 📑 메모리 고정거래가격(계약 가격) — mem_contract.py
+  function memContract(C){
+    if(!C || !C.items || !C.items.length) return "";
+    const R = C.read, c = C.items.find(x => x.short === "DDR4 8Gb 칩"), d5 = C.items.find(x => x.short.startsWith("DDR5"));
+    const card = (x, extra) => !x ? "" : `<div class="mm-kc"><div class="t">📑 ${esc(x.short)} <small>고정거래가 · ${esc(x.month)}</small></div>
+      <div class="v">$${x.last}</div><div class="c">지난달 ${pc(x.chg_1m)} <small>3달 ${pc(x.chg_3m)} · 1년 ${pc(x.chg_1y)}</small></div>${extra || ""}
+      <small class="muted">${esc(x.why)}${x.hi != null ? ` · 범위 $${x.lo}~$${x.hi}` : ""}</small></div>`;
+    return `<div class="panel ai-narr ct"><div class="lab">📑 고정거래가격 <small>메모리 회사와 큰 고객이 한 달 단위로 정하는 계약값 · 매달 말 발표</small></div>
+      ${R ? `<h2>${(AI_LV[R.level] || ["⚪"])[0]} ${esc(R.head)}</h2>${R.paras.map(p => `<p>${esc(p)}</p>`).join("")}` : ""}
+      <div class="mm-keys">${card(c, c && c.premium != null ? `<p>같은 칩 현물가 <b>$${c.spot_now}</b>(${esc(c.spot_date)}) → 현물이 고정보다 <b>${pc(c.premium)}</b></p>` : "")}${card(d5, `<p>DDR5 칩·서버 모듈 계약값은 유료라, 무료로 볼 수 있는 DDR5 계약값은 이 노트북 모듈뿐이에요.</p>`)}</div>
+      <div class="sp-two"><div class="chartbox"><h3>DDR4 8Gb 칩 — 고정거래가 vs 현물가 (달 평균, $)</h3><div class="cv"><canvas id="ct-c1"></canvas></div><div class="src">현물가가 위에 있으면 다음 계약값도 오를 압력, 아래로 내려오면 계약값 하락 신호</div></div>
+        <div class="chartbox"><h3>현물 − 고정 격차 (%) — DDR4 8Gb·16Gb 칩</h3><div class="cv"><canvas id="ct-c2"></canvas></div><div class="src">0% 아래 = 현물이 계약값보다 쌈 → 보통 한두 달 뒤 계약값도 내림</div></div></div>
+      <details style="margin-top:10px"><summary><b>📋 고정거래가 전체 품목</b> <small class="muted">${esc(C.source)} · 받은 시각 ${esc(C.made)}</small></summary>
+        <div style="overflow-x:auto"><table class="hist"><thead><tr><th>품목</th><th>계약 달</th><th>평균($)</th><th>지난달</th><th>3달</th><th>1년</th><th>현물 − 고정</th><th>기록</th></tr></thead><tbody>
+        ${C.items.map(x => `<tr><td style="text-align:left">${esc(x.short)} <small class="muted">${esc(x.name)}</small></td><td>${esc(x.month)}</td><td><b>${x.last}</b></td><td>${pc(x.chg_1m)}</td><td>${pc(x.chg_3m)}</td><td>${pc(x.chg_1y)}</td><td>${x.premium != null ? pc(x.premium) : "-"}</td><td>${esc(x.first)}~</td></tr>`).join("")}
+        </tbody></table></div>
+        <p class="muted" style="font-size:12.5px;margin:8px 0 0">무료 표는 이번 달 값과 지난달 대비 %만 줘서, 노트가 매일 받아 쌓고 과거(2020-12~)는 웹 아카이브 사본으로 채웠어요. 사본이 없는 달 일부는 다음 달 값 ÷ (1 + 변화율)로 거꾸로 계산했어요. 현물 − 고정은 같은 달 현물가 평균 기준(맨 위 숫자만 가장 최근 현물가).</p></details></div>`;
+  }
+  function memContractCharts(C){
+    if(!C || !C.items) return;
+    const c = C.items.find(x => x.short === "DDR4 8Gb 칩"), c16 = C.items.find(x => x.short === "DDR4 16Gb 칩");
+    if(!c) return;
+    const ms = Object.keys(c.series).sort();
+    const mk = (id, sets, unit, refs) => { const el = document.getElementById(id); if(el) charts.push(aiwLC(el, ms, sets, null, unit, refs)); };
+    mk("ct-c1", [{label: "고정거래가", color: "#1f3a68", data: c.series}, {label: "현물가(달 평균)", color: "#9b1c31", data: c.spot_month || {}}], "");
+    mk("ct-c2", [{label: "DDR4 8Gb", color: "#9b1c31", data: c.premium_series || {}}, ...(c16 ? [{label: "DDR4 16Gb", color: "#e8590c", data: c16.premium_series || {}}] : [])], "%", [{value: 0, label: "0%"}]);
   }
 
   let CU_RANGE = "10y";
